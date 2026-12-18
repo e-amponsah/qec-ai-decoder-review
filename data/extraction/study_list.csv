@@ -1,0 +1,95 @@
+covidence_id,study,year,title
+#81,Varsamopoulos 2020,2020.0,Comparing Neural Network Based Decoders for the Surface Code
+#82,Overwater 2022,2022.0,Neural-Network Decoders for Quantum Error Correction Using Surface Codes: A Space Exploration of the Hardware Cost-Performance Tradeoffs
+#83,Meinerz 2022,2022.0,Scalable Neural Decoder for Topological Surface Codes
+#84,Wang 2022,2022.0,Determination of quantum toric error correction code threshold using convolutional neural network decoders
+#85,Fitzek 2020,2020.0,Deep Q-learning decoder for depolarizing noise on the toric code
+#86,Varsamopoulos 2020,2020.0,Decoding surface code with a distributed neural network–based decoder
+#87,Chamberland 2023,2023.0,Techniques for combining fast local decoders with global decoders under circuit-level noise
+#88,Davaasuren 2020,2020.0,General framework for constructing fast and near-optimal machine-learning-based decoder of the topological stabilizer codes
+#90,Bordoni 2023,2023.0,Convolutional neural network based decoders for surface codes
+#91,Li 2023,2023.0,Convolutional-Neural-Network-Based Hexagonal Quantum Error Correction Decoder
+#97,Lange 2025,2025.0,Data-driven decoding of quantum error correcting codes using graph neural networks
+#98,Jung 2024,2024.0,Convolutional Neural Decoder for Surface Codes
+#100,Yon 2025,2025.0,A memristive neural decoder for cryogenic fault-tolerant quantum error correction
+#101,Xiao 2025,2025.0,A graph neural network and multi-task learning-based decoding algorithm for enhancing XZZX code stability in biased noise
+#105,Tian 2025,2025.0,Transformer-based quantum error decoding enhanced by QGANs: towards scalable surface code correction algorithms
+#107,Chong 2024,2024.0,Lookup Table and Neural Network Based Decoders for Real Time Quantum Error Correction
+#108,Weißl 2025,2025.0,An Equivariant Machine Learning Decoder for 3D Toric Codes
+#109,Wang 2025,2025.0,CIM-Based Parallel Fully FFNN Surface Code High-Level Decoder for Quantum Error Correction
+#110,Andreasson 2019,2019.0,Quantum error correction for the toric code using deep reinforcement learning
+#113,Meinerz 2024,2024.0,Machine learning assisted Quantum Error Correction and Quantum Feedback Control
+#115,Wang 2022,2022.0,Determining quantum topological semion code decoder performance and error correction effectiveness with reinforcement learning
+#117,Qu 2023,2023.0,Approximate error correction scheme for three-dimensional surface codes based reinforcement learning
+#118,Veeresh 2024,2024.0,RL-QEC: Harnessing Reinforcement Learning for Quantum Error Correction Advancements
+#119,Colomer 2020,2020.0,Reinforcement learning for optimal error correction of toric codes
+#120,Shibah 2025,2025.0,Adaptive Reinforcement Learning for Autonomous Quantum Error Correction in Surface Codes
+#125,Sheth 2020,2020.0,Neural ensemble decoding for topological quantum error-correcting codes
+#128,Lange 2023,2023.0,Decoding the surface code using graph neural networks
+#133,Cao 2022,2022.0,Quantum teleportation error suppression algorithm based on convolutional neural networks and quantum topological semion codes
+#135,Baireuther 2018,2018.0,Machine-learning-assisted correction of correlated qubit errors in a topological code
+#137,Bhoumik 2022,2022.0,Machine-learning based decoding of surface code syndromes in quantum error correction
+#139,Cao 2025,2025.0,Generative Decoding for Quantum Error-correcting Codes
+#142,Varsamopoulos 2019,2019.0,Neural network based decoders for the surface code
+#145,Havstöm 2023,2023.0,Machine Learning Assisted Quantum Error Correction Using Scalable Neural Network Decoders
+#146,Sweke 2020,2020.0,Reinforcement learning decoders for fault-tolerant quantum computation
+#148,Wang 2023,2023.0,Transformer-QEC: quantum error correction code decoding with transferable transformers
+#151,Varbanov 2025,2025.0,Neural network decoder for near-term surface-code experiments
+#153,Becker 2021,2021.0,Deep Reinforcement Learning for Quantum Error Correction
+#156,Bausch 2023,2023.0,"Learning to decode the surface code with a recurrent, transformer-based neural network"
+#157,Ding 2022,2022.0,Based on quantum topological stabilizer color code morphism neural network decoder
+#158,Qi-Di 2024,2024.0,Neural Network Decoder for topological PlanarSurface Codes with Depolarizing noise model
+#159,Bergentall 2021,2021.0,Quantum Error Correction Using Graph Neural Networks
+#161,Menti 2024,2024.0,Advanced decoding techniques for quantum error correcting codes.
+#163,Hu 2025,2025.0,Efficient and universal neural-network decoder for stabilizer-based quantum error correction
+#166,Senior 2025,2025.0,A scalable and real-time neural decoder for topological quantum codes
+#167,Bhoumik 2024,2024.0,Efficient syndrome decoder for heavy hexagonal qecc via machine learning
+#169,Torlai 2017,2017.0,Neural decoder for topological codes
+#170,Chen 2024,2024.0,Decoding topological XYZ 2 codes with reinforcement learning based on attention mechanisms
+#171,Ueno 2022,2022.0,NEO-QEC: Neural network enhanced online superconducting decoder for surface codes
+#174,Gicev 2023,2023.0,A scalable and fast artificial neural network syndrome decoder for surface codes
+#182,Matekole 2022,2022.0,Decoding surface codes with deep reinforcement learning and probabilistic policy reuse
+#183,PAI 2019,2019.0,Neural Network Based Decoder for Topological Codes
+#188,Varsamopoulos 2017,2017.0,Decoding small surface codes with feedforward neural networks
+#195,Choukroun 2024,2024.0,Deep quantum error correction
+#202,Zhu 2022,2022.0,Fast and Scalable Agent-Based Surface Code Deocder
+#205,Breuckmann 2018,2018.0,Scalable neural network decoders for higher dimensional quantum codes
+#210,Bausch 2024,2024.0,Learning high-accuracy error decoding for quantum processors
+#215,Egorov 2023,2023.0,The END: An equivariant neural decoder for quantum error correction
+#216,Zhang 2025,2025.0,Learning Neural Decoding with Parallelism and Self-Coordination for Quantum Error Correction
+#223,Ikeda 2025,2025.0,Probing and Enhancing the Robustness of GNN-based QEC Decoders with Reinforcement Learning
+#225,,,Sequential Graph-Based Decoding of the Surface Code using a Hybrid Graph and Recurrent Neural Network Model
+#229,Ji 2025,2025.0,Quantum toric code decoding method based on syndrome-preliminary error fusion module and ResNet architecture
+#232,Ji 2023,2023.0,Fault-tolerant quaternary belief propagation decoding based on a neural network
+#233,Cao 2023,2023.0,qecGPT: decoding quantum error-correcting codes with generative pre-trained transformers
+#235,Hall 2024,2024.0,Artificial neural network syndrome decoding on IBM quantum processors
+#237,Martin 2022,2022.0,Evaluating Neural Network Decoder Performance for Quantum Error Correction Using Various Data Generation Models
+#240,Baireuther 2019,2019.0,Neural network decoder for topological color codes with circuit level noise
+#244,Fitzek 2019,2019.0,Error correction for depolarising noise on a quantum system using deep RL
+#248,Zhang 2023,2023.0,"A scalable, fast and programmable neural decoder for fault-tolerant quantum computation using surface codes"
+#257,Gicev 2025,2025.0,Fully convolutional 3D neural network decoders for surface codes with syndrome circuit noise
+#266,Fjelddahl 2024,2024.0,Data-driven decoding of the surface code using a neural matching decoder
+#267,Li 2024,2024.0,Recurrent neural network decoding of rotated surface codes based on distributed strategy
+#271,Badger 2021,2021.0,Performance of Various Low-Level Decoders for Surface Codes in the Presence of Measurement Error
+#278,Li 2025,2025.0,GAN Decoder on a Quantum Toric Code for Noise‐Robust Quantum Teleportation
+#284,Chamberland 2018,2018.0,Deep neural decoders for near term fault-tolerant experiments
+#286,Olsson 2020,2020.0,Distributed Training for Deep Reinforcement Learning Decoders on the Toric Code
+#289,Li 2025,2025.0,Global receptive field transformer decoder method on quantum surface code data and syndrome error correction
+#293,Maskara 2019,2019.0,Advantages of versatile neural-network decoding for topological codes
+#296,Ge 2025,2025.0,Graph Neural Network Decoding of Surface Codes with Diagonally Correlated Two-Qubit Z Errors
+#312,Ataides 2025,2025.0,Neural Decoders for Universal Quantum Algorithms
+#313,Ni 2020,2020.0,Neural network decoders for large-distance 2d toric codes
+#315,Wagner 2019,2019.0,Symmetries for a high level neural decoder on the toric code
+#319,Cicero 2025,2025.0,Low-Latency GNN for quantum error correction
+#336,Pridgar 2025,2025.0,Quantum error correction using Deep learning
+#337,Convy 2022,2022.0,Machine learning for continuous quantum error correction on superconducting qubits
+#342,Chinni 2019,2019.0,Neural decoder for topological codes using pseudo-inverse of parity check matrix
+#344,Peled 2026,2026.0,Neural Minimum Weight Perfect Matching for Quantum Error Codes
+#346,Krastanov 2017,2017.0,Deep neural network probabilistic decoder for stabilizer codes
+#389,Wang 2024,2024.0,Group Convolutional Decoders for Toric Codes
+#397,Huo 2025,2025.0,FPGA-Accelerated Early-Exit Neural Decoder for Quantum Error Correction
+#398,Zhou 2025,2025.0,Learning to decode logical circuits
+#419,Lee 2025,2025.0,Scalable Neural Decoders for Practical Real-Time Quantum Error Correction
+#426,Varona 2020,2020.0,Determination of the semion code threshold using neural decoders
+#471,Fernandez 2018,2018.0,Machine learning quantum error correction codes: learning the toric code
+#485,Théveniaut 2021,2021.0,A NEAT quantum error decoder

@@ -1,0 +1,35 @@
+{
+ "ris": {
+  "gs.ris": 80,
+  "gsnew.ris": 960,
+  "scopus.ris": 29
+ },
+ "total": 1069,
+ "dup": 126,
+ "screened": 943,
+ "irr": 732,
+ "sought": 211,
+ "inacc": 7,
+ "assessed": 204,
+ "ft_excl": 96,
+ "ft_reasons": {
+  "No machine-learning component": 72,
+  "Not a topological code": 14,
+  "Quantum ML without a decoding focus": 9,
+  "Code design, not decoding": 1
+ },
+ "stage1_included": 108,
+ "re_excl": 15,
+ "re_reasons": {
+  "duplicate record": 2,
+  "not a primary study": 1,
+  "not an AI decoder": 5,
+  "no quantitative outcome": 4,
+  "not a topological code": 2,
+  "not a research report": 1
+ },
+ "reports_in": 93,
+ "linked": 6,
+ "studies": 87,
+ "theses": 14
+}

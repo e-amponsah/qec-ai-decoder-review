@@ -1,0 +1,16 @@
+covidence_id,decision,reason,linked_to,note
+#132,exclude,duplicate record,#85,Same PRR paper (Fitzek 2020) imported twice
+#502,exclude,duplicate record,#82,arXiv version of the same TQE paper (Overwater 2022)
+#430,exclude,not a primary study,,News & Buzz item about Google Willow (The Innovation 2025)
+#310,exclude,not an AI decoder,,LLM-based quantum code generation; no decoder evaluated
+#259,exclude,not an AI decoder,,Classical belief-propagation variants; no machine learning
+#693,exclude,not an AI decoder,,Classical decoder for 3D toric codes; neural decoders mentioned only as related work
+#127,exclude,not an AI decoder,,RL controls device calibration; the decoder is a separately trained NN
+#94,exclude,not an AI decoder,,RL-inspired optimisation of priors for a classical matching decoder
+#500,exclude,no quantitative outcome,#94,Conference abstract of the #94 method; no numbers
+#616,exclude,not a topological code,,Neural decoder for a cyclic-topology (ring) code that is not a topological stabilizer code
+#537,exclude,no quantitative outcome,,APS March Meeting 2019 abstract; qualitative claims only
+#579,exclude,no quantitative outcome,,APS March Meeting 2023 abstract; no numbers
+#531,exclude,no quantitative outcome,#266,SMT 2025 abstract of the neural matching decoder reported in full in #266
+#300,exclude,not a research report,,"US patent 12057859 B1; scanned image, no evaluated results in text"
+#337,exclude,not a topological code,,3-qubit repetition code with continuous QEC

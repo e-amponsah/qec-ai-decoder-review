@@ -1,0 +1,56 @@
+{
+ "title": "Data for: Are AI decoders ready for fault-tolerant quantum computers? A systematic review and evidence audit of neural decoding for topological quantum error correction",
+ "upload_type": "dataset",
+ "license": "cc-by-4.0",
+ "creators": [
+  {
+   "name": "Amponsah, Elliot",
+   "affiliation": "Quantum Computing and Assistive Technologies Lab, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"
+  },
+  {
+   "name": "Manu Addo Boakye, Godfred",
+   "affiliation": "Quantum Computing and Assistive Technologies Lab, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"
+  },
+  {
+   "name": "Boakye, Anthony Nana",
+   "affiliation": "Quantum Computing and Assistive Technologies Lab, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"
+  },
+  {
+   "name": "Ashiagbor, Prince Winston",
+   "affiliation": "Quantum Computing and Assistive Technologies Lab, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"
+  },
+  {
+   "name": "Owusu, Frederica Efia Birago",
+   "affiliation": "Quantum Computing and Assistive Technologies Lab, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"
+  },
+  {
+   "name": "Arthur, Juliet",
+   "affiliation": "Quantum Computing and Assistive Technologies Lab, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"
+  },
+  {
+   "name": "Banful, Ama Branoa",
+   "affiliation": "Quantum Computing and Assistive Technologies Lab, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"
+  },
+  {
+   "name": "Fosu, Dickson Marfo",
+   "affiliation": "Quantum Computing and Assistive Technologies Lab, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"
+  },
+  {
+   "name": "Owusu Agyemang, Justice",
+   "affiliation": "Quantum Computing and Assistive Technologies Lab, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"
+  },
+  {
+   "name": "Kponyo, Jerry John",
+   "affiliation": "Quantum Computing and Assistive Technologies Lab, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"
+  }
+ ],
+ "description": "Search exports, screening records, full-text extraction with page-level evidence, evidence coding of 87 studies, derived counts and supplementary tables for the systematic review.",
+ "keywords": [
+  "quantum error correction",
+  "neural decoders",
+  "surface code",
+  "systematic review",
+  "PRISMA",
+  "evidence audit"
+ ]
+}

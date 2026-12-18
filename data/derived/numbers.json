@@ -1,0 +1,234 @@
+{
+ "all": {
+  "n": 87,
+  "by_year_phase": {
+   "2017-2020": 23,
+   "2021-2023": 26,
+   "2024-2026": 38
+  },
+  "arch": {
+   "Recurrent (RNN/LSTM)": 7,
+   "Feed-forward (FFNN/MLP)": 12,
+   "Hybrid NN+classical": 13,
+   "Convolutional (CNN)": 14,
+   "Reinforcement learning": 14,
+   "Graph neural network": 8,
+   "Transformer / attention": 15,
+   "Generative": 3,
+   "Other": 1
+  },
+  "code": {
+   "Surface": 48,
+   "Surface/toric": 3,
+   "Toric": 16,
+   "Surface + colour": 6,
+   "Heavy-hex": 3,
+   "Other": 1,
+   "Higher-dimensional toric/surface": 3,
+   "Other topological": 4,
+   "Colour": 3
+  },
+  "noise": {
+   "Circuit-level": 20,
+   "Code-capacity": 43,
+   "Phenomenological": 15,
+   "Experimental hardware data": 8,
+   "Not reported": 1
+  },
+  "hardware_data": 9,
+  "maxd_le7": 34,
+  "maxd_known": 86,
+  "maxd_ge25": 5,
+  "baseline": {
+   "standard": 53,
+   "literature-only": 10,
+   "strong": 14,
+   "none": 8,
+   "unclear": 2
+  },
+  "outcome": {
+   "better": 44,
+   "comparable": 20,
+   "worse": 6,
+   "mixed": 7,
+   "no head-to-head": 10
+  },
+  "latency": {
+   "Software timing": 19,
+   "Hardware estimate (synthesis/simulator)": 5,
+   "Not reported": 52,
+   "Complexity only": 6,
+   "Measured on hardware": 5
+  },
+  "drift_any": 3,
+  "code_available": 24,
+  "uncertainty": 34,
+  "baseline_sanity_flag": 11,
+  "realistic_and_strong": 11,
+  "codecap_only": 43
+ },
+ "excluding_theses": {
+  "n": 73,
+  "by_year_phase": {
+   "2017-2020": 19,
+   "2021-2023": 20,
+   "2024-2026": 34
+  },
+  "arch": {
+   "Recurrent (RNN/LSTM)": 7,
+   "Feed-forward (FFNN/MLP)": 10,
+   "Hybrid NN+classical": 12,
+   "Convolutional (CNN)": 12,
+   "Reinforcement learning": 10,
+   "Graph neural network": 4,
+   "Transformer / attention": 15,
+   "Generative": 3
+  },
+  "code": {
+   "Surface": 39,
+   "Surface/toric": 3,
+   "Toric": 11,
+   "Surface + colour": 6,
+   "Heavy-hex": 3,
+   "Other": 1,
+   "Higher-dimensional toric/surface": 3,
+   "Other topological": 4,
+   "Colour": 3
+  },
+  "noise": {
+   "Circuit-level": 17,
+   "Code-capacity": 34,
+   "Phenomenological": 13,
+   "Experimental hardware data": 8,
+   "Not reported": 1
+  },
+  "hardware_data": 9,
+  "maxd_le7": 28,
+  "maxd_known": 72,
+  "maxd_ge25": 4,
+  "baseline": {
+   "standard": 44,
+   "literature-only": 8,
+   "strong": 14,
+   "none": 6,
+   "unclear": 1
+  },
+  "outcome": {
+   "better": 43,
+   "comparable": 17,
+   "worse": 3,
+   "mixed": 3,
+   "no head-to-head": 7
+  },
+  "latency": {
+   "Software timing": 14,
+   "Hardware estimate (synthesis/simulator)": 5,
+   "Not reported": 44,
+   "Complexity only": 5,
+   "Measured on hardware": 5
+  },
+  "drift_any": 3,
+  "code_available": 20,
+  "uncertainty": 26,
+  "baseline_sanity_flag": 9,
+  "realistic_and_strong": 11,
+  "codecap_only": 34
+ },
+ "n_theses": 14,
+ "n_records_extracted": 94,
+ "n_linked_reports": 6,
+ "n_excluded_at_extraction": 1,
+ "n_low_quality_flag": 5,
+ "crosstab": {
+  "outcome_by_baseline_all": {
+   "standard": {
+    "better": 29,
+    "comparable": 12,
+    "worse": 5,
+    "mixed": 6,
+    "no head-to-head": 1
+   },
+   "literature-only": {
+    "better": 3,
+    "no head-to-head": 3,
+    "comparable": 4
+   },
+   "strong": {
+    "better": 9,
+    "worse": 1,
+    "mixed": 1,
+    "comparable": 3
+   },
+   "none": {
+    "comparable": 1,
+    "no head-to-head": 4,
+    "better": 3
+   },
+   "unclear": {
+    "no head-to-head": 2
+   }
+  },
+  "outcome_by_noise_all": {
+   "Circuit-level": {
+    "better": 9,
+    "worse": 2,
+    "comparable": 7,
+    "no head-to-head": 2
+   },
+   "Code-capacity": {
+    "comparable": 9,
+    "better": 21,
+    "worse": 3,
+    "no head-to-head": 7,
+    "mixed": 3
+   },
+   "Phenomenological": {
+    "better": 10,
+    "mixed": 3,
+    "comparable": 2
+   },
+   "Experimental hardware data": {
+    "better": 4,
+    "mixed": 1,
+    "no head-to-head": 1,
+    "worse": 1,
+    "comparable": 1
+   },
+   "Not reported": {
+    "comparable": 1
+   }
+  },
+  "outcome_theses": {
+   "comparable": 3,
+   "mixed": 4,
+   "worse": 3,
+   "better": 1,
+   "no head-to-head": 3
+  },
+  "outcome_non_theses": {
+   "better": 43,
+   "comparable": 17,
+   "worse": 3,
+   "mixed": 3,
+   "no head-to-head": 7
+  },
+  "outcome_of_sanity_flagged": {
+   "better": 8,
+   "no head-to-head": 1,
+   "mixed": 2
+  },
+  "realistic_and_strong_ids": {
+   "#97": "better",
+   "#98": "better",
+   "#139": "better",
+   "#151": "mixed",
+   "#210": "better",
+   "#163": "better",
+   "#166": "better",
+   "#216": "better",
+   "#312": "comparable",
+   "#398": "comparable",
+   "#419": "comparable"
+  }
+ }
+}

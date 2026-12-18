@@ -1,0 +1,1277 @@
+﻿TY  - JOUR
+AU  - Wang, Z
+AU  - Tang, H
+TI  - Artificial intelligence for quantum error correction: A comprehensive review
+JF  - arXiv preprint arXiv:2412.20380
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2412.20380
+UR  - https://arxiv.org/pdf/2412.20380
+PY  - 2024///
+AB  - … among the earliest supervised learning approaches in QEC. Torlai and Melko [20] demonstrated an FNN-based decoder for toric code, a topological code defined on a torus. Their work …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 18 cites: https://scholar.google.com/scholar?cites=17013666771920115154&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 18
+ER  - 
+
+TY  - PDF
+AU  - Erol, V
+TI  - Quantum Error Correction and Fault-Tolerant Computing: Recent Progress in Codes, Decoders, and Architectures
+PB  - preprints.org
+UR  - https://www.preprints.org/frontend/manuscript/d668cb326753152d4d11e2d445f59efd/download_pub
+UR  - https://www.preprints.org/frontend/manuscript/d668cb326753152d4d11e2d445f59efd/download_pub
+PY  - 2025///
+AB  - … machine learning-based decoder algorithms, evaluating their performance through complexity analysis and threshold … IBM’s roadmap focuses on building larger surface code instances …
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+
+TY  - PDF
+AU  - Maes, SH
+TI  - Adaptive Co-Design of Quantum Machine Learning Algorithms and Error Correction Protocols using Reinforcement Learning
+PB  - researchgate.net
+UR  - https://www.researchgate.net/profile/Stephane-Maes-2/publication/391773773_Adaptive_Co-Design_of_Quantum_Machine_Learning_Algorithms_and_Error_Correction_Protocols_using_Reinforcement_Learning/links/68267fb6026fee1034f86ae7/Adaptive-Co-Design-of-Quantum-Machine-Learning-Algorithms-and-Error-Correction-Protocols-using-Reinforcement-Learning.pdf
+UR  - https://www.researchgate.net/profile/Stephane-Maes-2/publication/391773773_Adaptive_Co-Design_of_Quantum_Machine_Learning_Algorithms_and_Error_Correction_Protocols_using_Reinforcement_Learning/links/68267fb6026fee1034f86ae7/Adaptive-Co-Design-of-Quantum-Machine-Learning-Algorithms-and-Error-Correction-Protocols-using-Reinforcement-Learning.pdf
+PY  - 2025///
+AB  - … However, implementing QEC codes, such as the widely studied Surface Code ([31] and … The application of AI, especially deep learning, to QEC decoding [9] signifies a potential shift …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 3 cites: https://scholar.google.com/scholar?cites=821984990364079191&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 3
+ER  - 
+
+TY  - PDF
+AU  - Keçeci, M
+TI  - Quantum Error Correction Codes and Their Impact on Scalable Quantum Computation: Current Approaches and Future Perspectives
+PB  - academia.edu
+UR  - https://www.academia.edu/download/122920318/Quantum_Error_Correction_Codes_and_Their_Impact_on_Scalable_Quantum_Computation_24052025_0.pdf
+UR  - https://www.academia.edu/download/122920318/Quantum_Error_Correction_Codes_and_Their_Impact_on_Scalable_Quantum_Computation_24052025_0.pdf
+PY  - 2025///
+AB  - … The toric code is a topological quantum error correction code… problems such as efficient decoding algorithms, fault-tolerant … techniques (especially reinforcement learning) in optimizing …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 62 cites: https://scholar.google.com/scholar?cites=1018243955681974714&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 62
+ER  - 
+
+TY  - JOUR
+AU  - Üstün, OK
+TI  - Quantum Error Correction: A Review of Foundational Principles and Recent Developments
+JF  - Authorea Preprints
+PB  - techrxiv.org
+DO  - 10.36227/techrxiv.176652753.39635974
+UR  - https://www.techrxiv.org/doi/full/10.36227/techrxiv.176652753.39635974
+UR  - https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.176652753.39635974
+PY  - 2025///
+AB  - … studied surface code for QEC. While the … error decoding for quantum processors7 This paper shows a significant advancement in QEC by introducing a machine learning-based decoder …
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+
+TY  - PDF
+AU  - Erol, V
+TI  - A Comprehensive Review of Recent Progress in Quantum Error Correction: Codes, Decoders, and Fault-Tolerant Architectures
+PB  - preprints.org
+UR  - https://www.preprints.org/frontend/manuscript/8b5ff0385c1ada4bf27ba37062d0b17b/download_pub
+UR  - https://www.preprints.org/frontend/manuscript/8b5ff0385c1ada4bf27ba37062d0b17b/download_pub
+PY  - 2025///
+AB  - … and newer, machine learning-based decoder approaches. The … "below-threshold" error correction using a surface code on … decoding, which is a critical requirement for continuous QEC […
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+
+TY  - JOUR
+AU  - Vanajakshi, NM
+AU  - Chandra, M
+TI  - Understanding Optimization Approaches for Enhancing Quantum Error Detection and Correction
+JF  - 2024 3rd International …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10774725/
+PY  - 2024///
+AB  - … Correction (QEC) codes like Shor code or the surface-code, QCs can encode data into … decoding approach which was built using Convolutional-Neural-Network (CNN) for QEC. They …
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+
+TY  - JOUR
+AU  - Arya, V
+AU  - Naikoo, BMUD
+TI  - Advancements and Challenges in Error Control Coding for Modern Communication Systems: A Comprehensive Review
+JF  - 2025 1st International Conference on …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/11085375/
+PY  - 2025///
+AB  - … integration of machine learning in code design and decoding and the role of … (QEC) is important to protect data from decoration and errors. Techniques such as noise and surface code …
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+
+TY  - JOUR
+AU  - Chatterjee, A
+AU  - Phalak, K
+AU  - Ghosh, S
+TI  - Quantum error correction for dummies
+JF  - 2023 IEEE International …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10313604/
+UR  - https://arxiv.org/pdf/2304.08678
+PY  - 2023///
+AB  - … for a surface code would look exactly like the toric code lattice … decoding algorithms: Sometimes the complexity of decoding … Additionally, machine learning is being utilized to optimize …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 42 cites: https://scholar.google.com/scholar?cites=9142761324569464001&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 42
+ER  - 
+
+TY  - JOUR
+AU  - Thakur, VS
+AU  - Kumar, A
+AU  - Das, J
+AU  - Dev, K
+AU  - ...
+TI  - Quantum Error Correction Codes in Consumer Technology: Modelling and Analysis
+JF  - IEEE Transactions on …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10643222/
+PY  - 2024///
+AB  - … Decoding: The corrected quantum information is then decoded to retrieve the original … a threshold, varying with the QEC code [51]. For example, in the correction for surface code error, …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 18 cites: https://scholar.google.com/scholar?cites=4555817375947947761&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 18
+ER  - 
+
+TY  - HTML
+AU  - Alexeev, Y
+AU  - Farag, MH
+AU  - Patti, TL
+AU  - Wolf, ME
+AU  - Ares, N
+AU  - ...
+TI  - Artificial intelligence for quantum computing
+JF  - Nature …
+PB  - nature.com
+UR  - https://www.nature.com/articles/s41467-025-65836-3
+UR  - https://www.nature.com/articles/s41467-025-65836-3
+PY  - 2025///
+AB  - … , preventing the below-threshold operation needed to perform fault-… threshold face scaling obstacles. FTQC is demanding and necessitates more resourceful QEC codes, faster decoder …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 24 cites: https://scholar.google.com/scholar?cites=1375352015244024951&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 24
+ER  - 
+
+TY  - JOUR
+AU  - Matsumine, T
+AU  - Ochiai, H
+TI  - Recent advances in deep learning for channel coding: A survey
+JF  - IEEE Open Journal of the …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10702508/
+UR  - https://ieeexplore.ieee.org/iel8/8782661/8901158/10702508.pdf
+PY  - 2024///
+AB  - … Channel decoding is a popular DL application, as the decoding problem is essentially the … a deep neural network (DNN) to replace or augment a conventional channel decoder with …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 20 cites: https://scholar.google.com/scholar?cites=8092581857701804102&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 20
+ER  - 
+
+TY  - HTML
+AU  - Nyirahafashimana, V
+AU  - Shah, N Mohd
+AU  - ...
+TI  - Exploring quasi-geometric frameworks for quantum error-correcting codes: a systematic review: V. Nyirahafashimana et al.
+JF  - Quantum Information …
+PB  - Springer
+DO  - 10.1007/s11128-025-04904-5
+UR  - https://link.springer.com/article/10.1007/s11128-025-04904-5
+UR  - https://link.springer.com/article/10.1007/s11128-025-04904-5
+PY  - 2025///
+AB  - … strategies for improving quantum error correction in quantum … geometric codes like the surface code, which encodes qubits … performance by implementing a linear, decoupled decoder …
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+
+TY  - JOUR
+AU  - Bhoumik, D
+AU  - Sur-Kolay, S
+AU  - Iyengar, SS
+TI  - Synergy of machine learning with quantum computing and communication
+JF  - arXiv preprint arXiv:2310.03434
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2310.03434
+UR  - https://arxiv.org/pdf/2310.03434
+PY  - 2023///
+AB  - … is quantum error correction (QEC). Like classical error correction, quantum error correction also … In [53], the authors present a decoding algorithm suitable for topological code where the …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 4 cites: https://scholar.google.com/scholar?cites=3378666929750439268&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 4
+ER  - 
+
+TY  - JOUR
+AU  - Mahmud, I
+AU  - Abdelhadi, A
+TI  - Quantum Codes: A Comprehensive Survey of Techniques, Challenges, and Future Directions
+JF  - Authorea Preprints
+PB  - techrxiv.org
+DO  - 10.36227/techrxiv.175417353.36927731
+UR  - https://www.techrxiv.org/doi/full/10.36227/techrxiv.175417353.36927731
+UR  - https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.175417353.36927731
+PY  - 2025///
+AB  - … By consolidating the landscape of quantum error correction … , including machine learning-based decoding, subsystem … The most famous examples are the toric code and the surface code…
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+
+TY  - HTML
+AU  - iOlius, A deMarti
+AU  - Fuentes, P
+AU  - Orús, R
+AU  - Crespo, PM
+AU  - ...
+TI  - Decoding algorithms for surface codes
+JF  - Quantum
+PB  - quantum-journal.org
+UR  - https://quantum-journal.org/papers/q-2024-10-10-1498/
+UR  - https://quantum-journal.org/papers/q-2024-10-10-1498/
+PY  - 2024///
+AB  - … We describe the core principles of these decoding … Quantum error correction is required in order to construct quantum computers that are able to operate reliably. The performance of an …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 83 cites: https://scholar.google.com/scholar?cites=9679676841122502215&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 83
+ER  - 
+
+TY  - JOUR
+AU  - Garani, SS
+AU  - Nadkarni, PJ
+AU  - Raina, A
+TI  - Theory behind quantum error correcting codes: An overview
+JF  - Journal of the Indian Institute of …
+PB  - Springer
+DO  - 10.1007/s41745-023-00392-7
+UR  - https://link.springer.com/article/10.1007/s41745-023-00392-7
+PY  - 2023///
+AB  - … the theory behind quantum error correction, central to the … We are headed to the artificial intelligence (AI) era that aims … decoding, a departure from hard-decision decoding. Iterative …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 9 cites: https://scholar.google.com/scholar?cites=15160634674283467020&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 9
+ER  - 
+
+TY  - JOUR
+AU  - Miao, S
+AU  - Schnerring, A
+AU  - Li, H
+AU  - Schmalen, L
+TI  - Quaternary neural belief propagation decoding of quantum LDPC codes with overcomplete check matrices
+JF  - IEEE Access
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10876114/
+UR  - https://ieeexplore.ieee.org/iel8/6287639/6514899/10876114.pdf
+PY  - 2025///
+AB  - … II, we briefly review the notions of QEC with quantum stabilizer … This motivates the utilization of neural network (NN) … 3 the BP4 decoding results for the toric code with d = 8 and the GB …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 10 cites: https://scholar.google.com/scholar?cites=3837418477514193726&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 10
+ER  - 
+
+TY  - JOUR
+AU  - AbuGhanem, M
+TI  - Google Quantum AI's Quest for Error-Corrected Quantum Computers
+JF  - arXiv preprint arXiv:2410.00917
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2410.00917
+UR  - https://arxiv.org/pdf/2410.00917
+PY  - 2024///
+AB  - … The application of quantum computing to machine learning … , particularly in quantum error correction and achieving quantum … -5 surface code slightly surpasses the performance of its av…
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 13 cites: https://scholar.google.com/scholar?cites=4948767902917611219&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 13
+ER  - 
+
+TY  - JOUR
+AU  - Hassan, SS
+AU  - Khan, LU
+AU  - Park, YM
+AU  - ...
+TI  - Quantum machine learning for 6G space-air-ground integrated networks: a comprehensive Tutorial and Survey
+JF  - … Surveys &Tutorials
+PB  - ieeexplore.ieee.org
+DO  - 10.22541/au.174733096.61197083
+UR  - https://ieeexplore.ieee.org/abstract/document/11165357/
+UR  - https://www.authorea.com/doi/pdf/10.22541/au.174733096.61197083
+PY  - 2025///
+AB  - … -low latency, and multi-dimensional networking. The complex nature of SAGINs has driven researchers to explore classical machine learning (… through detailed performance metrics and …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 4 cites: https://scholar.google.com/scholar?cites=12863242916606020233&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 4
+ER  - 
+
+TY  - JOUR
+AU  - Krenn, M
+AU  - Landgraf, J
+AU  - Foesel, T
+AU  - Marquardt, F
+TI  - Artificial intelligence and machine learning for quantum technologies
+JF  - Physical Review A
+PB  - APS
+DO  - 10.1103/PhysRevA.107.010101
+UR  - https://journals.aps.org/pra/abstract/10.1103/PhysRevA.107.010101
+UR  - https://link.aps.org/pdf/10.1103/PhysRevA.107.010101
+PY  - 2023///
+AB  - … In practice, the surface code is the most promising QEC … In [152] this was applied to the surface code, exemplified in a … hierarchical decoder that combines a convolutional neural network …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 211 cites: https://scholar.google.com/scholar?cites=5611275767203845520&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 211
+ER  - 
+
+TY  - PDF
+AU  - Cho, EY
+AU  - On, JH
+AU  - Kim, CY
+AU  - Cha, G
+TI  - Research Trends in Quantum Error Decoders for Fault-Tolerant Quantum Computing
+JF  - … and Telecommunications Trends
+PB  - ettrends.etri.re.kr
+UR  - https://ettrends.etri.re.kr/ettrends/204/0905204004/034-050.%20%EC%A1%B0%EC%9D%80%EC%98%81_204%ED%98%B8.pdf
+UR  - https://ettrends.etri.re.kr/ettrends/204/0905204004/034-050.%20%EC%A1%B0%EC%9D%80%EC%98%81_204%ED%98%B8.pdf
+PY  - 2023///
+AB  - … decoding has been focused on developing conventional and neural-network-based decoding … trends in decoders for quantum error correction with high accuracy, neural-network-based …
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+
+TY  - PDF
+AU  - Njoki, WA
+TI  - Statistical Challenges and Opportunities in Quantum Computing: A Review
+JF  - revolution
+PB  - researchgate.net
+UR  - https://www.researchgate.net/profile/Kiu-Publication-Extension/publication/383549131_Statistical_Challenges_and_Opportunities_in_Quantum_Computing_A_Review/links/66d1e0ccbd20173667618c72/Statistical-Challenges-and-Opportunities-in-Quantum-Computing-A-Review.pdf
+UR  - https://www.researchgate.net/profile/Kiu-Publication-Extension/publication/383549131_Statistical_Challenges_and_Opportunities_in_Quantum_Computing_A_Review/links/66d1e0ccbd20173667618c72/Statistical-Challenges-and-Opportunities-in-Quantum-Computing-A-Review.pdf
+AB  - … Surface Code: The surface code is a topological QEC code that encodes logical qubits into … efficient codes, improving decoding algorithms, and integrating machine learning methods to …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 2 cites: https://scholar.google.com/scholar?cites=14645293599087711981&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 0000): 2
+ER  - 
+
+TY  - JOUR
+AU  - Ma, H
+AU  - Qi, B
+AU  - Petersen, IR
+AU  - Wu, RB
+AU  - ...
+TI  - Machine learning for estimation and control of quantum systems
+JF  - National Science …
+PB  - academic.oup.com
+UR  - https://academic.oup.com/nsr/article-abstract/12/8/nwaf269/8191249
+UR  - https://academic.oup.com/nsr/article/12/8/nwaf269/8191249?ref=hackernoon.com
+PY  - 2025///
+AB  - … reinforcement learning (DRL) methods have been extensively applied to quantum error correction … in quantum estimation tasks and the performance of learning-based optimization of …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 13 cites: https://scholar.google.com/scholar?cites=9650541884270213143&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 13
+ER  - 
+
+TY  - JOUR
+AU  - Jayashankar, A
+AU  - Mandayam, P
+TI  - Quantum error correction: Noise-adapted techniques and applications
+JF  - Journal of the Indian Institute of Science
+PB  - Springer
+DO  - 10.1007/s41745-022-00332-x
+UR  - https://link.springer.com/article/10.1007/s41745-022-00332-x
+UR  - https://arxiv.org/pdf/2208.00365
+PY  - 2023///
+AB  - … of errors, followed by decoding, which brings the information … show how neural network-based learning can be used to … fields in physics, from the toric code 60 which has given rise to …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 41 cites: https://scholar.google.com/scholar?cites=5702279861906124810&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 41
+ER  - 
+
+TY  - JOUR
+AU  - Zhou, H
+AU  - Cain, M
+AU  - Lukin, MD
+TI  - Opportunities in full-stack design of low-overhead fault-tolerant quantum computation
+JF  - Nature Computational Science
+PB  - nature.com
+UR  - https://www.nature.com/articles/s43588-025-00895-6
+PY  - 2025///
+AB  - … QEC code for two-dimensional planar architectures is the surface code, owing to its high physical error threshold … challenging than the surface code, as the decoding hypergraph can …
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+
+TY  - JOUR
+AU  - Carrasquilla, J
+TI  - Machine learning for quantum matter
+JF  - Advances in Physics: X
+PB  - Taylor &Francis
+DO  - 10.1080/23746149.2020.1797528
+UR  - https://www.tandfonline.com/doi/abs/10.1080/23746149.2020.1797528
+UR  - https://www.tandfonline.com/doi/pdf/10.1080/23746149.2020.1797528
+PY  - 2020///
+AB  - … a quantum error correction algorithm for bit-flip errors on the toric code using reinforcement learning … represent a viable route for finding decoding schemes that perform on par with hand-…
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 330 cites: https://scholar.google.com/scholar?cites=15518167726191757713&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2020): 330
+ER  - 
+
+TY  - PDF
+AU  - AbuGhanem, M
+TI  - Superconducting quantum computers: who is leading the future?
+JF  - EPJ Quantum Technology
+PB  - Springer
+DO  - 10.1140/epjqt/s40507-025-00405-7
+UR  - https://link.springer.com/content/pdf/10.1140/epjqt/s40507-025-00405-7.pdf
+UR  - https://link.springer.com/content/pdf/10.1140/epjqt/s40507-025-00405-7.pdf
+PY  - 2025///
+AB  - … -threshold performance while achieving a decoding latency of … of real-time decoding to offline neural network decoding [… 11 Quantum error correction below the Surface code threshold. …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 11 cites: https://scholar.google.com/scholar?cites=12696835786489710968&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 11
+ER  - 
+
+TY  - JOUR
+AU  - Kaldari, J
+AU  - Tariq, S
+AU  - Al-Kuwari, S
+AU  - Chen, SYC
+AU  - ...
+TI  - Quantum Reinforcement Learning: Recent Advances and Future Directions
+JF  - arXiv preprint arXiv …
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2510.14595
+UR  - https://arxiv.org/pdf/2510.14595
+PY  - 2025///
+AB  - … for quantum error correction on the toric code … -performance decoding strategies under realistic noise conditions. RL has also been used to design autonomous quantum error correction …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 1 cites: https://scholar.google.com/scholar?cites=1055091821686193463&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 1
+ER  - 
+
+TY  - JOUR
+AU  - Gonzalez-Zalba, MF
+AU  - Franceschi, S De
+AU  - Charbon, E
+AU  - ...
+TI  - Scaling silicon-based quantum computing using CMOS technology
+JF  - Nature …
+PB  - nature.com
+UR  - https://www.nature.com/articles/s41928-021-00681-y
+UR  - https://arxiv.org/pdf/2011.11753
+PY  - 2021///
+AB  - … The most forgiving QEC method, the surface code, sets a 1% … set at the surface code error threshold has been recently … machine-learning models that anticipate qubit performance from …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 339 cites: https://scholar.google.com/scholar?cites=404500968585494356&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 339
+ER  - 
+
+TY  - JOUR
+AU  - Alexeev, Y
+AU  - Batista, VS
+AU  - Bauman, N
+AU  - ...
+TI  - A perspective on quantum computing applications in quantum chemistry using 25–100 logical qubits
+JF  - Journal of Chemical …
+PB  - ACS Publications
+DO  - 10.1021/acs.jctc.5c01038
+UR  - https://pubs.acs.org/doi/abs/10.1021/acs.jctc.5c01038
+UR  - https://arxiv.org/pdf/2506.19337
+PY  - 2025///
+AB  - … , high-performance computing (HPC), and artificial intelligence (AI)… AI contributes by improving decoder throughput for QEC, … adopt performance-based milestones tied to hardware/QEC, …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 4 cites: https://scholar.google.com/scholar?cites=1351207456196826621&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 4
+ER  - 
+
+TY  - JOUR
+AU  - Mohseni, M
+AU  - Scherer, A
+AU  - Johnson, KG
+AU  - ...
+TI  - How to build a quantum supercomputer: Scaling from hundreds to millions of qubits
+JF  - arXiv preprint arXiv …
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2411.10406
+UR  - https://arxiv.org/pdf/2411.10406
+PY  - 2024///
+AB  - … chemistry calculations on surface-code error-corrected … classical optimization and machine learning problems in a cost… A QEC decoder can then infer the most likely errors for the …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 33 cites: https://scholar.google.com/scholar?cites=6324917338646112215&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 33
+ER  - 
+
+TY  - JOUR
+AU  - Mohseni, M
+AU  - Scherer, A
+AU  - Johnson, KG
+AU  - Wertheim, O
+AU  - ...
+TI  - How to build a quantum supercomputer: Scaling challenges and opportunities
+JF  - TBD
+PB  - osti.gov
+UR  - https://www.osti.gov/biblio/2504206
+UR  - https://www.osti.gov/servlets/purl/2504206
+PY  - 2024///
+AB  - … chemistry calculations on surface-code error-corrected … classical optimization and machine learning problems in a cost… A QEC decoder can then infer the most likely errors for the …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 36 cites: https://scholar.google.com/scholar?cites=8400477930236943952&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 36
+ER  - 
+
+TY  - JOUR
+AU  - Zhu, Y
+AU  - Niu, S
+AU  - Wu, D
+TI  - Synergizing Error Suppression, Mitigation and Correction for Fault-Tolerant Quantum Computing
+JF  - … Conference on Trust, Privacy and Security …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10835735/
+PY  - 2024///
+AB  - … science, cryptography artificial intelligence, finance and … QEC codes include stabilizer code, CSS code, surface code, … decoding algorithms to unleash the true power of good QEC …
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+
+TY  - JOUR
+AU  - Sood, V
+AU  - Chauhan, RP
+TI  - Archives of quantum computing: research progress and challenges
+JF  - Archives of Computational Methods in …
+PB  - search.proquest.com
+UR  - https://search.proquest.com/openview/67196c7accce706db7391caf52392fd7/1?pq-origsite=gscholar&cbl=1486352
+PY  - 2024///
+AB  - … cryogenic temperatures, quantum machine learning, and support … enhance quantum error correction technologies to alleviate … architecture for the surface code decoding unit is proposed …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 56 cites: https://scholar.google.com/scholar?cites=6033449969663626034&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 56
+ER  - 
+
+TY  - JOUR
+AU  - Jiang, YY
+AU  - Deng, C
+AU  - Fan, H
+AU  - Li, BY
+AU  - Sun, L
+AU  - ...
+TI  - Advancements in superconducting quantum computing
+JF  - National Science …
+PB  - academic.oup.com
+UR  - https://academic.oup.com/nsr/article-abstract/12/8/nwaf246/8165689
+UR  - https://academic.oup.com/nsr/article/12/8/nwaf246/8165689
+PY  - 2025///
+AB  - … , demonstrations of quantum error correction based on surface … surface code error threshold necessary for fault-tolerant quantum computing. However, achieving such high performance …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 9 cites: https://scholar.google.com/scholar?cites=2615282987246845700&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 9
+ER  - 
+
+TY  - JOUR
+AU  - Du, Y
+AU  - Zhu, Y
+AU  - Zhang, YH
+AU  - Hsieh, MH
+AU  - ...
+TI  - Artificial intelligence for representing and characterizing quantum systems
+JF  - arXiv preprint arXiv …
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2509.04923
+UR  - https://arxiv.org/pdf/2509.04923
+PY  - 2025///
+AB  - … Quantum error correction. Although quantum error mitigation is … intermediate step, quantum error correction (QEC) remains the … applied to QEC, particularly in the decoding procedure, …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 4 cites: https://scholar.google.com/scholar?cites=591385119246924243&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 4
+ER  - 
+
+TY  - JOUR
+AU  - Venkatesha, S
+AU  - Parthasarathi, R
+TI  - Survey on redundancy based-fault tolerance methods for processors and hardware accelerators-trends in quantum computing, heterogeneous systems and reliability
+JF  - ACM Computing Surveys
+PB  - dl.acm.org
+DO  - 10.1145/3663672
+UR  - https://dl.acm.org/doi/abs/10.1145/3663672
+UR  - https://dl.acm.org/doi/pdf/10.1145/3663672
+PY  - 2024///
+AB  - … quantum computing and quantum error correction are also dis… Bit-level faults in the hardware can damage a deep neural network … decoder for every byte it decodes. When the instruction …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 8 cites: https://scholar.google.com/scholar?cites=9664931589312777407&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 8
+ER  - 
+
+TY  - HTML
+AU  - Xu, X
+AU  - Benjamin, S
+AU  - Chen, J
+AU  - Sun, J
+AU  - Yuan, X
+AU  - Zhang, P
+TI  - A herculean task: Classical simulation of quantum computers
+JF  - Science Bulletin
+PB  - Elsevier
+UR  - https://www.sciencedirect.com/science/article/pii/S2095927325010382
+UR  - https://www.sciencedirect.com/science/article/pii/S2095927325010382
+PY  - 2025///
+AB  - In the effort to develop useful quantum computers, simulating quantum machines with conventional classical computing resources is a key capability. Such simulations will always face …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 57 cites: https://scholar.google.com/scholar?cites=10286418903494609649&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 57
+ER  - 
+
+TY  - HTML
+AU  - Sajjan, M
+AU  - Li, J
+AU  - Selvarajan, R
+AU  - Sureshbabu, SH
+AU  - ...
+TI  - Quantum machine learning for chemistry and physics
+JF  - Chemical Society …
+PB  - pubs.rsc.org
+UR  - https://pubs.rsc.org/en/content/articlehtml/2022/cs/d2cs00203e
+UR  - https://pubs.rsc.org/en/content/articlehtml/2022/cs/d2cs00203e
+PY  - 2022///
+AB  - … The collective effect of both of these would be to introduce noise or errors thereby hampering the performance of the algorithm. Quantum error-correction (QEC) schemes were proposed …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 189 cites: https://scholar.google.com/scholar?cites=3878608513291651948&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 189
+ER  - 
+
+TY  - JOUR
+AU  - Shang, MH
+AU  - Xu, Y
+AU  - Liang, Z
+AU  - Yang, X
+AU  - Zheng, J
+AU  - ...
+TI  - Multiscale engineering of diamond nitrogen-vacancy centres: from atomic defect dynamics to functional quantum devices
+JF  - Journal of Materials …
+PB  - pubs.rsc.org
+UR  - https://pubs.rsc.org/en/content/articlehtml/2025/tc/d5tc03413b
+PY  - 2025///
+AB  - … quantum error correction using NV arrays has gained theoretical traction through implementations of Kitaev's Toric code… -based AI decoder to improve quantum error correction (QEC) by …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 1 cites: https://scholar.google.com/scholar?cites=10717212848026782264&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 1
+ER  - 
+
+TY  - HTML
+AU  - Kjaergaard, M
+AU  - Schwartz, ME
+AU  - ...
+TI  - Superconducting qubits: Current state of play
+JF  - Annual Review of …
+PB  - annualreviews.org
+DO  - 10.1146/annurev-conmatphys-031119-050605
+UR  - https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031119-050605
+UR  - https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031119-050605
+PY  - 2020///
+AB  - … of quantum error correction and review progress in experiments using parity readout, often used in the context of realizing subsections of the surface code (… error is known as decoding. …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 2340 cites: https://scholar.google.com/scholar?cites=7649978764477123742&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2020): 2340
+ER  - 
+
+TY  - JOUR
+AU  - Nguyen, LB
+AU  - Koolstra, G
+AU  - Kim, Y
+AU  - Morvan, A
+AU  - Chistolini, T
+AU  - ...
+TI  - Blueprint for a high-performance fluxonium quantum processor
+JF  - PRX Quantum
+PB  - APS
+DO  - 10.1103/PRXQuantum.3.037001
+UR  - https://link.aps.org/doi/10.1103/PRXQuantum.3.037001
+UR  - https://link.aps.org/pdf/10.1103/PRXQuantum.3.037001
+PY  - 2022///
+AB  - … of quantum error correction (QEC) provides a promising path to reach this goal [34–37]. The essence of the QEC … suppression of this platform using the XZZX surface code [80], showing …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 120 cites: https://scholar.google.com/scholar?cites=14575675910362228670&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 120
+ER  - 
+
+TY  - JOUR
+AU  - Chinnappan, C Columbus
+AU  - ...
+TI  - Quantum computing: Foundations, architecture and applications
+JF  - Engineering …
+PB  - Wiley Online Library
+DO  - 10.1002/eng2.70337
+UR  - https://onlinelibrary.wiley.com/doi/abs/10.1002/eng2.70337
+UR  - https://onlinelibrary.wiley.com/doi/pdf/10.1002/eng2.70337
+PY  - 2025///
+AB  - … In combination with artificial intelligence and machine learning, … 20 millikelvin and employs the “surface code” for error correction, … Quantum Error Correction (QEC) plays a pivotal role in …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 3 cites: https://scholar.google.com/scholar?cites=13563297383469550546&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 3
+ER  - 
+
+TY  - JOUR
+AU  - Ojha, AC
+TI  - Quantum Machine Learning and Generative AI: Emerging Applications and Challenges in Data Synthesis and Analysis
+JF  - IUP Journal of Information Technology
+PB  - search.proquest.com
+UR  - https://search.proquest.com/openview/b108f9ce5944de35df194411d8f1bdac/1?pq-origsite=gscholar&cbl=2029987
+PY  - 2025///
+AB  - … The intersection of artificial intelligence (AI) and quantum computing has given rise to the emergence of quantum machine learning (QML) and quantum generative AI (QGAI). These two …
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+
+TY  - JOUR
+AU  - Yocam, E
+AU  - Rizi, A
+AU  - Kamepalli, M
+AU  - Vaidyan, V
+AU  - ...
+TI  - Quantum adversarial machine learning and defense strategies: Challenges and opportunities
+JF  - arXiv preprint arXiv …
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2412.12373
+UR  - https://arxiv.org/pdf/2412.12373?
+PY  - 2024///
+AB  - … This poses challenges when implementing and training complex quantum machine learning models. For example, executing quantum error correction on NISQ devices is non-trivial …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 4 cites: https://scholar.google.com/scholar?cites=5678311274786448375&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 4
+ER  - 
+
+TY  - HTML
+AU  - Mimona, MA
+AU  - Mobarak, MH
+AU  - Ahmed, E
+AU  - Kamal, F
+AU  - ...
+TI  - Nanowires: Exponential speedup in quantum computing
+JF  - Heliyon
+PB  - cell.com
+UR  - https://www.cell.com/heliyon/fulltext/S2405-8440(24)07971-4
+UR  - https://www.cell.com/heliyon/fulltext/S2405-8440(24)07971-4
+PY  - 2024///
+AB  - … as entanglement engineering, quantum error correction, and a … of tackling difficulties related to decoding mitigation, error … features is called a topological code. Their current status as …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 8 cites: https://scholar.google.com/scholar?cites=10661227138694636265&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 8
+ER  - 
+
+TY  - JOUR
+AU  - Melko, RG
+AU  - Carrasquilla, J
+TI  - Language models for quantum simulation
+JF  - Nature Computational Science
+PB  - nature.com
+UR  - https://www.nature.com/articles/s43588-023-00578-0
+PY  - 2024///
+AB  - … Most obviously, machine learning is well suited to leverage … an encoder–decoder architecture, the decoder is tasked with … (highly important for some quantum error-correction schemes). …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 30 cites: https://scholar.google.com/scholar?cites=2955506748592878789&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 30
+ER  - 
+
+TY  - JOUR
+AU  - Khan, MA
+AU  - Aman, MN
+AU  - Sikdar, B
+TI  - Beyond bits: A review of quantum embedding techniques for efficient information processing
+JF  - IEEE access
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10479501/
+UR  - https://ieeexplore.ieee.org/iel7/6287639/6514899/10479501.pdf
+PY  - 2024///
+AB  - … machine learning (QML) domain, can be found in [38]… applications, such as QEC firmware and ‘‘Surface Code’’ techniques … While not as space-efficient as QHT, QFT-based decoding is …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 54 cites: https://scholar.google.com/scholar?cites=8726655420498434138&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 54
+ER  - 
+
+TY  - JOUR
+AU  - Jha, N
+AU  - Parakh, A
+AU  - Subramaniam, M
+TI  - Quantum Key Distribution: Bridging Theoretical Security Proofs, Practical Attacks, and Error Correction for Quantum-Augmented Networks
+JF  - arXiv preprint arXiv:2511.20602
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2511.20602
+UR  - https://arxiv.org/pdf/2511.20602
+PY  - 2025///
+AB  - … QEC cycle capable of detecting and correcting both bit- and phase-flip errors. The authors implement the surface code … of reinforcement learning (RL) to optimize QEC parameters in real …
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+
+TY  - JOUR
+AU  - Zeydan, E
+AU  - Alwis, C De
+AU  - Khan, R
+AU  - Turk, Y
+AU  - ...
+TI  - Quantum Technologies for Beyond 5G and 6G Networks: Applications, Opportunities, and Challenges
+JF  - arXiv preprint arXiv …
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2504.17133
+UR  - https://arxiv.org/pdf/2504.17133
+PY  - 2025///
+AB  - … overall performance of AI and machine learning applications … M-PAM modulation makes decoding as complex as solving … , and surface code are examples of quantum error correction …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 12 cites: https://scholar.google.com/scholar?cites=337570167260305973&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 12
+ER  - 
+
+TY  - HTML
+AU  - Lamata, L
+TI  - Quantum reinforcement learning with quantum photonics
+JF  - Photonics
+PB  - mdpi.com
+UR  - https://www.mdpi.com/2304-6732/8/2/33
+UR  - https://www.mdpi.com/2304-6732/8/2/33
+PY  - 2021///
+AB  - … Quantum machine learning has emerged as a promising paradigm that could accelerate machine learning calculations. Inside this field, quantum reinforcement learning aims at …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 27 cites: https://scholar.google.com/scholar?cites=2339647477512219855&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 27
+ER  - 
+
+TY  - HTML
+AU  - Ranno, L
+AU  - Tan, YZ
+AU  - Coleto, AG
+AU  - To, VHN
+AU  - Tian, S
+AU  - Sun, Y
+AU  - ...
+TI  - The emerging applications of silicon photonics
+JF  - Newton
+PB  - cell.com
+UR  - https://www.cell.com/newton/fulltext/S2950-6360(25)00349-4
+UR  - https://www.cell.com/newton/fulltext/S2950-6360(25)00349-4
+PY  - 2025///
+AB  - … -level programmability of neural-network synapses. This perspective … -threshold surface-code memories on production-level hardware with ∼1.1-μm code cycles and real-time decoding…
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+
+TY  - JOUR
+AU  - Tomar, S
+AU  - Tripathi, R
+AU  - Kumar, S
+TI  - Comprehensive survey of qml: from data analysis to algorithmic advancements
+JF  - arXiv preprint arXiv:2501.09528
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2501.09528
+UR  - https://arxiv.org/pdf/2501.09528
+PY  - 2025///
+AB  - … Fault Tolerance: Quantum Error Correction (QEC) codes, like Shor’s code and the surface code, offer … The first step results decoding, where the probabilities derived from quantum state …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 15 cites: https://scholar.google.com/scholar?cites=17358598121422965744&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 15
+ER  - 
+
+TY  - JOUR
+AU  - LaRose, R
+TI  - A brief history of quantum vs classical computational advantage
+JF  - arXiv preprint arXiv:2412.14703
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2412.14703
+UR  - https://arxiv.org/pdf/2412.14703
+PY  - 2024///
+AB  - … review recent experiments in quantum error correction — the … This line of work culminated in the most recent surface code … error rates were below the surface code threshold. (Note that …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 10 cites: https://scholar.google.com/scholar?cites=1094046906873326978&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 10
+ER  - 
+
+TY  - PDF
+AU  - Khan, K
+TI  - Quantum Data Science: Leveraging Data Analytics for Advancing Quantum Computing
+PB  - preprints.org
+UR  - https://www.preprints.org/frontend/manuscript/dd32a1b34329e89a15f1bfb923e8442a/download_pub
+UR  - https://www.preprints.org/frontend/manuscript/dd32a1b34329e89a15f1bfb923e8442a/download_pub
+PY  - 2024///
+AB  - … Additionally, we discuss quantum error correction and noise … Conversely, techniques for decoding quantum states into … , the Shor code, and the surface code, each offering different …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 1 cites: https://scholar.google.com/scholar?cites=17493179618919795956&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 1
+ER  - 
+
+TY  - JOUR
+AU  - Li, Y
+AU  - Zhang, H
+AU  - Zhang, C
+AU  - Huang, T
+AU  - ...
+TI  - A survey of quantum internet protocols from a layered perspective
+JF  - … Surveys &Tutorials
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10422804/
+PY  - 2024///
+AB  - … Machine learning has also been applied to design and optimize QEC codes and construct … in surface code to demonstrate interoperability between different types of quantum networks. …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 36 cites: https://scholar.google.com/scholar?cites=7833798356559392346&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 36
+ER  - 
+
+TY  - JOUR
+AU  - Chand, S
+AU  - Goundar, S
+AU  - Bandhana, D
+AU  - Avanija, J
+AU  - ...
+TI  - A Systematic Literature Review of Quantum Computing
+JF  - Quantum …
+PB  - api.taylorfrancis.com
+UR  - https://api.taylorfrancis.com/content/chapters/edit/download?identifierName=doi&identifierValue=10.1201/9781003538950-5&type=chapterpdf
+AB  - … qubit technology, quantum error correction codes, quantum … the mapping of quantum machine learning itself. The challenges … -performance gate constructions and decoding algorithms …
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+
+TY  - JOUR
+AU  - Branchini, B
+AU  - Conficconi, D
+AU  - Peverelli, F
+AU  - ...
+TI  - A bird's eye view on quantum computing: Current and future trends
+JF  - IEEE EUROCON …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10198957/
+UR  - https://re.public.polimi.it/bitstream/11311/1235625/5/birdseyequantum_eurocon23.pdf
+PY  - 2023///
+AB  - … : On-line quantum error correction with a superconducting decoder for surface code,” in 2021 … Sebastiano, “Neural-network decoders for quantum error correction using surface codes: A …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 8 cites: https://scholar.google.com/scholar?cites=18281440137378683208&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 8
+ER  - 
+
+TY  - JOUR
+AU  - Ravi, P
+AU  - Chattopadhyay, A
+AU  - ...
+TI  - Security and quantum computing: An overview
+JF  - 2022 IEEE 23rd Latin …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/9936966/
+UR  - https://eprint.iacr.org/2022/1372.pdf
+PY  - 2022///
+AB  - … , supply-chain optimization and machine learning, to name a few. … various quantum error correction codes, surface code is … /Decoding: Based on the encoding/decoding mechanism, it is …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 12 cites: https://scholar.google.com/scholar?cites=7168507941577832457&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 12
+ER  - 
+
+TY  - HTML
+AU  - Rosa, E
+AU  - Vaccaro, M
+AU  - Placidi, E
+AU  - D'Andrea, ML
+AU  - Liporace, F
+AU  - ...
+TI  - Quantum Neural Networks in Magnetic Resonance Imaging: Advancing Diagnostic Precision Through Emerging Computational Paradigms
+JF  - Computers
+PB  - mdpi.com
+UR  - https://www.mdpi.com/2073-431X/14/12/529
+UR  - https://www.mdpi.com/2073-431X/14/12/529
+PY  - 2025///
+AB  - … quantum computing and artificial intelligence to provide … to adopt advanced machine learning and hybrid quantum–… for quantum error correction, such as the surface code, which …
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+
+TY  - JOUR
+AU  - Mishra, N
+AU  - Kapil, M
+AU  - Rakesh, H
+AU  - Anand, A
+AU  - ...
+TI  - Quantum machine learning: A review and current status
+JF  - … Analytics and Innovation …
+PB  - Springer
+DO  - 10.1007/978-981-15-5619-7_8
+UR  - https://link.springer.com/chapter/10.1007/978-981-15-5619-7_8
+UR  - https://www.researchgate.net/profile/Bikash-Behera/publication/335836247_Quantum_Machine_Learning_A_Review_and_Current_Status/links/5d8268fc299bf1996f7749d1/Quantum-Machine-Learning-A-Review-and-Current-Status.pdf
+PY  - 2020///
+AB  - … quantum phase of matter, quantum error correction (QEC) optimization which probes for an … systems such as the Ising Model, Toric code, graph states and stabilizer codes have been …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 109 cites: https://scholar.google.com/scholar?cites=16131890441672948537&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2020): 109
+ER  - 
+
+TY  - JOUR
+AU  - Saranya, R
+AU  - Nandhini, P
+AU  - Swathi, D
+TI  - Integrating Quantum Computing with Cybersecurity: Challenges and Opportunities
+JF  - Quantum Computing, Cyber Security …
+PB  - Springer
+DO  - 10.1007/978-981-96-4948-8_3
+UR  - https://link.springer.com/chapter/10.1007/978-981-96-4948-8_3
+PY  - 2025///
+AB  - … Advance Machine Learning: Improve machine learning … Quantum error correction codes, such as the Surface Code … This algorithm depends on the hardness of decoding a general …
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+
+TY  - JOUR
+AU  - Manna, A
+AU  - Goswami, RS
+TI  - Generative adversarial networks in the quantum realm: Computational insights, implementation difficulties, and analytical benchmarks
+JF  - Engineering Research Express
+PB  - iopscience.iop.org
+DO  - 10.1088/2631-8695/ae282a
+UR  - https://iopscience.iop.org/article/10.1088/2631-8695/ae282a/meta
+PY  - 2025///
+AB  - … machine learning algorithms. In order to decode the surface code, the most popular quantum error-correction … data x by means of a measurement decoding scheme implemented in the …
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+
+TY  - HTML
+AU  - Phalak, K
+AU  - Chatterjee, A
+AU  - Ghosh, S
+TI  - Quantum random access memory for dummies
+JF  - Sensors
+PB  - mdpi.com
+UR  - https://www.mdpi.com/1424-8220/23/17/7462
+UR  - https://www.mdpi.com/1424-8220/23/17/7462
+PY  - 2023///
+AB  - … In general, with the exception of trainable machine learning-… , a procedure known as ‘decoding’. Traditional RAM requires … is compatible with surface code quantum error correction. In …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 57 cites: https://scholar.google.com/scholar?cites=16346246724958466950&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 57
+ER  - 
+
+TY  - JOUR
+AU  - Schlömer, H
+AU  - Bohrdt, A
+TI  - Machine learning applications in cold atom quantum simulators
+JF  - arXiv preprint arXiv:2509.08011
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2509.08011
+UR  - https://arxiv.org/pdf/2509.08011
+PY  - 2025///
+AB  - … at finite temperature as well as the toric code in the ground state, … Applied to the toric code, it identified vertex and plaquette … topological models) and quantum error correction protocols. …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 1 cites: https://scholar.google.com/scholar?cites=436289526159100546&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 1
+ER  - 
+
+TY  - JOUR
+AU  - Zhou, X
+AU  - Shen, A
+AU  - Hu, S
+AU  - Ni, W
+AU  - Wang, X
+AU  - ...
+TI  - Towards Quantum-Native Communication Systems: State-of-the-Art, Trends, and Challenges
+JF  - … Surveys &Tutorials
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/11021496/
+PY  - 2025///
+AB  - … , QD routing, and QD artificial intelligence. The recent research … Quantum error correction [86] will be critical in a … The decoding process must be done according to Alice’s encoding …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 14 cites: https://scholar.google.com/scholar?cites=6623646461480787786&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 14
+ER  - 
+
+TY  - JOUR
+AU  - Lall, D
+AU  - Agarwal, A
+AU  - Zhang, W
+AU  - Lindoy, L
+AU  - ...
+TI  - A review and collection of metrics and benchmarks for quantum computers: definitions, methodologies and software
+JF  - arXiv preprint arXiv …
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2502.06717
+UR  - https://arxiv.org/pdf/2502.06717
+PY  - 2025///
+AB  - … relevance for quantum error correction (QEC), since QEC promises … general variational quantum machine learning algorithms, … 156], and error-decoding latencies [155]. Given the large …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 6 cites: https://scholar.google.com/scholar?cites=1287659650620315513&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 6
+ER  - 
+
+TY  - JOUR
+AU  - Tian, J
+AU  - Sun, X
+AU  - Du, Y
+AU  - Zhao, S
+AU  - Liu, Q
+AU  - ...
+TI  - Recent advances for quantum neural networks in generative learning
+JF  - … on Pattern Analysis …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10113742/
+UR  - https://arxiv.org/pdf/2206.03066
+PY  - 2023///
+AB  - … is through quantum machine learning, especially quantum … QGLMs from the perspective of machine learning. Particularly, we … in both conventional machine learning tasks and quantum …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 126 cites: https://scholar.google.com/scholar?cites=3435589117001786499&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 126
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, Y
+AU  - Zhang, X
+AU  - Sun, J
+AU  - Lin, H
+AU  - Huang, Y
+AU  - Lv, D
+AU  - ...
+TI  - Fault-tolerant quantum algorithms for quantum molecular systems: A survey
+JF  - arXiv preprint arXiv …
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2502.02139
+UR  - https://arxiv.org/pdf/2502.02139
+PY  - 2025///
+AB  - … the feasibility of quantum error correction (QEC), a … Finally, we discuss various schemes for decoding information… problem is closely related to the Toric code model [202], and …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 7 cites: https://scholar.google.com/scholar?cites=8066338491220786733&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 7
+ER  - 
+
+TY  - HTML
+AU  - Memon, QA
+AU  - Ahmad, M Al
+AU  - Pecht, M
+TI  - Quantum computing: navigating the future of computation, challenges, and technological breakthroughs
+JF  - Quantum Reports
+PB  - mdpi.com
+UR  - https://www.mdpi.com/2624-960X/6/4/39
+UR  - https://www.mdpi.com/2624-960X/6/4/39
+PY  - 2024///
+AB  - … yield the performance of the quantum error correction code … on the encoded qubit using a decoder in real time to detect … the requisite threshold for error correction via the surface-code …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 85 cites: https://scholar.google.com/scholar?cites=12718874872820671872&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 85
+ER  - 
+
+TY  - JOUR
+AU  - Yan, G
+AU  - Wu, W
+AU  - Chen, Y
+AU  - Pan, K
+AU  - Lu, X
+AU  - Zhou, Z
+AU  - ...
+TI  - Quantum circuit synthesis and compilation optimization: Overview and prospects
+JF  - arXiv preprint arXiv …
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2407.00736
+UR  - https://arxiv.org/pdf/2407.00736?
+PY  - 2024///
+AB  - … of quantum error correction codes … and decoding processes of quantum error correction codes. Current research in this domain encompasses heuristic methods [160], machine learning …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 56 cites: https://scholar.google.com/scholar?cites=18244868972243398454&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 56
+ER  - 
+
+TY  - JOUR
+AU  - Gill, SS
+AU  - Kumar, A
+AU  - Singh, H
+AU  - Singh, M
+AU  - ...
+TI  - Quantum computing: A taxonomy, systematic review and future directions
+JF  - Software: Practice …
+PB  - Wiley Online Library
+DO  - 10.1002/spe.3039
+UR  - https://onlinelibrary.wiley.com/doi/abs/10.1002/spe.3039
+UR  - https://onlinelibrary.wiley.com/doi/am-pdf/10.1002/spe.3039
+PY  - 2022///
+AB  - … machine learning promises to speed up machine learning … Quantum error correction is done to protect the quantum … -quality error encoder and decoder at two ends of data transmission. …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 702 cites: https://scholar.google.com/scholar?cites=13169185583566785579&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 702
+ER  - 
+
+TY  - JOUR
+AU  - Tiwari, KS
+AU  - Kadam, RS
+AU  - Dudhedia, MA
+AU  - ...
+TI  - Reversible Logic Gates and Applications-A Low Power Solution to VLSI Chips.
+JF  - Mathematical …
+PB  - search.ebscohost.com
+UR  - https://search.ebscohost.com/login.aspx?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=23690739&AN=176380027&h=6ARvS8rweSC0A8T0UbgfIetECB4LQ6gLsSH%2FYajYXKP97pzOSaiTGE41J8d6w0ImODEW%2BxsSWxD%2FMjhRAFaE7w%3D%3D&crl=c
+PY  - 2024///
+AB  - … The CNOT gate is a fundamental component in quantum error correction codes, such as the surface code. The quantum cost is 1. It is used to propagate errors and perform syndrome …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 12 cites: https://scholar.google.com/scholar?cites=3784140690345304411&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 12
+ER  - 
+
+TY  - PDF
+AU  - Eboseremen, BO
+AU  - Okare, BP
+AU  - ...
+TI  - The Future of Quantum Computing: A Review of Potential Impacts on IT Industry
+JF  - International …
+PB  - allmultidisciplinaryjournal.com
+UR  - https://www.allmultidisciplinaryjournal.com/uploads/archives/20250814104859_MGE-2025-4-274.1.pdf
+UR  - https://www.allmultidisciplinaryjournal.com/uploads/archives/20250814104859_MGE-2025-4-274.1.pdf
+PY  - 2023///
+AB  - … optimization problems and machine learning algorithms, offering … The hardness of decoding specific codes forms the basis for … Quantum error correction codes, such as the surface code, …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 10 cites: https://scholar.google.com/scholar?cites=15074047293486835204&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 10
+ER  - 
+
+TY  - JOUR
+AU  - Endo, S
+AU  - Cai, Z
+AU  - Benjamin, SC
+AU  - Yuan, X
+TI  - Hybrid quantum-classical algorithms and quantum error mitigation
+JF  - Journal of the Physical …
+PB  - journals.jps.jp
+DO  - 10.7566/JPSJ.90.032001
+UR  - https://journals.jps.jp/doi/abs/10.7566/JPSJ.90.032001
+UR  - https://journals.jps.jp/doi/full/10.7566/JPSJ.90.032001
+PY  - 2021///
+AB  - … quantum algorithms in machine learning. In general, machine learning provides a universal approach … Here, we illustrate two examples 143 , 144 ) for realising QEC on NISQ computers. …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 764 cites: https://scholar.google.com/scholar?cites=1790646267364594139&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 764
+ER  - 
+
+TY  - HTML
+AU  - Ghamsari, MS
+TI  - Quantum computing applications in biology
+JF  - Discover Computing
+PB  - Springer
+DO  - 10.1007/s10791-025-09803-y
+UR  - https://link.springer.com/article/10.1007/s10791-025-09803-y
+UR  - https://link.springer.com/article/10.1007/s10791-025-09803-y
+PY  - 2025///
+AB  - … of conventional machine learning systems, … performance limitations of modern high-performance CPUs and GPUs [49]. Quantum Machine Learning (QML) integrates machine learning …
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+
+TY  - JOUR
+AU  - Singh, M
+AU  - Sood, SK
+AU  - Bhatia, M
+TI  - Post-quantum Cryptography: A Review on Cryptographic Solutions for the Era of Quantum Computing
+JF  - Archives of Computational Methods in …
+PB  - Springer
+DO  - 10.1007/s11831-025-10412-7
+UR  - https://link.springer.com/article/10.1007/s11831-025-10412-7
+PY  - 2025///
+AB  - … The integration of AI illustrates the increasing collaboration between machine learning methodologies and the development or assessment of quantum-resistant cryptography algorithms…
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 4 cites: https://scholar.google.com/scholar?cites=10841182599734415348&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 4
+ER  - 
+
+TY  - JOUR
+AU  - Elsharkawy, A
+AU  - To, XTM
+AU  - Seitz, P
+AU  - Chen, Y
+AU  - ...
+TI  - Integration of quantum accelerators with high performance computing—a review of quantum programming tools
+JF  - ACM Transactions on …
+PB  - dl.acm.org
+DO  - 10.1145/3743149
+UR  - https://dl.acm.org/doi/abs/10.1145/3743149
+UR  - https://dl.acm.org/doi/pdf/10.1145/3743149
+PY  - 2025///
+AB  - … Key challenges include bandwidth and latency limitations, data encoding and decoding, synchronization, and scalability. Addressing these challenges involves utilizing high-speed …
+M1  - Query date: 2026-01-09 14:07:20
+M1  - 43 cites: https://scholar.google.com/scholar?cites=11612763098443940945&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 43
+ER  - 
+
+TY  - PDF
+AU  - Jong, KIM Dae
+AU  - CHA, SS
+TI  - A Systematic Literature Review on Business Applications of Quantum Computing and Corporate Response Strategies
+JF  - The Journal of Industrial Distribution & …
+PB  - accesson.kr
+UR  - https://accesson.kr/jidb/assets/pdf/56144/journal-16-3-39.pdf
+UR  - https://accesson.kr/jidb/assets/pdf/56144/journal-16-3-39.pdf
+PY  - 2025///
+AB  - … The field of quantum error correction … -threshold surface code memories on their Willow chip, implementing a distance-7 code and a distance-5 code integrated with a realtime decoder. …
+M1  - Query date: 2026-01-09 14:07:20
+ER  - 
+

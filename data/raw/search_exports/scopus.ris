@@ -1,0 +1,438 @@
+﻿TY  - Article
+AU  - Varsamopoulos, S.
+TI  - Comparing Neural Network Based Decoders for the Surface Code
+JF  - IEEE Transactions on Computers
+DO  - 10.1109/TC.2019.2948612
+SN  - 0018-9340
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85078862949&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/85078862949
+PY  - 2020///
+VL  - 69
+IS  - 2
+SP  - 300
+EP  - 311
+M1  - Query date: 2026-01-09 14:09:08
+M1  - 57 cites: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85078862949&origin=inward
+N1  - Cited By (since 2020): 57
+ER  - 
+
+TY  - Article
+AU  - Overwater, R.W.J.
+TI  - Neural-Network Decoders for Quantum Error Correction Using Surface Codes: A Space Exploration of the Hardware Cost-Performance Tradeoffs
+JF  - IEEE Transactions on Quantum Engineering
+DO  - 10.1109/TQE.2022.3174017
+SN  - 2689-1808
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85131653183&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/85131653183
+PY  - 2022///
+VL  - 3
+M1  - Query date: 2026-01-09 14:09:08
+M1  - 52 cites: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85131653183&origin=inward
+N1  - Cited By (since 2022): 52
+ER  - 
+
+TY  - Article
+AU  - Meinerz, K.
+TI  - Scalable Neural Decoder for Topological Surface Codes
+JF  - Physical Review Letters
+DO  - 10.1103/PhysRevLett.128.080505
+SN  - 0031-9007
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85126023373&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/85126023373
+PY  - 2022///
+VL  - 128
+IS  - 8
+M1  - Query date: 2026-01-09 14:09:08
+M1  - 36 cites: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85126023373&origin=inward
+N1  - Cited By (since 2022): 36
+ER  - 
+
+TY  - Article
+AU  - Wang, H.W.
+TI  - Determination of quantum toric error correction code threshold using convolutional neural network decoders
+JF  - Chinese Physics B
+DO  - 10.1088/1674-1056/ac11e3
+SN  - 1674-1056
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85121741728&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/85121741728
+PY  - 2022///
+VL  - 31
+IS  - 1
+M1  - Query date: 2026-01-09 14:09:08
+M1  - 22 cites: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85121741728&origin=inward
+N1  - Cited By (since 2022): 22
+ER  - 
+
+TY  - Article
+AU  - Fitzek, D.
+TI  - Deep Q-learning decoder for depolarizing noise on the toric code
+JF  - Physical Review Research
+DO  - 10.1103/PhysRevResearch.2.023230
+SN  - 2643-1564
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85092561230&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/85092561230
+PY  - 2020///
+VL  - 2
+IS  - 2
+M1  - Query date: 2026-01-09 14:09:08
+M1  - 21 cites: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85092561230&origin=inward
+N1  - Cited By (since 2020): 21
+ER  - 
+
+TY  - Article
+AU  - Varsamopoulos, S.
+TI  - Decoding surface code with a distributed neural network–based decoder
+JF  - Quantum Machine Intelligence
+DO  - 10.1007/s42484-020-00015-9
+SN  - 2524-4906
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85098611990&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/85098611990
+PY  - 2020///
+VL  - 2
+IS  - 1
+M1  - Query date: 2026-01-09 14:09:08
+M1  - 20 cites: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85098611990&origin=inward
+N1  - Cited By (since 2020): 20
+ER  - 
+
+TY  - Article
+AU  - Chamberland, C.
+TI  - Techniques for combining fast local decoders with global decoders under circuit-level noise
+JF  - Quantum Science and Technology
+DO  - 10.1088/2058-9565/ace64d
+SN  - 2058-9565
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85167511845&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/85167511845
+PY  - 2023///
+VL  - 8
+IS  - 4
+M1  - Query date: 2026-01-09 14:09:08
+M1  - 17 cites: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85167511845&origin=inward
+N1  - Cited By (since 2023): 17
+ER  - 
+
+TY  - Article
+AU  - Davaasuren, A.
+TI  - General framework for constructing fast and near-optimal machine-learning-based decoder of the topological stabilizer codes
+JF  - Physical Review Research
+DO  - 10.1103/PhysRevResearch.2.033399
+SN  - 2643-1564
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85092600424&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/85092600424
+PY  - 2020///
+VL  - 2
+IS  - 3
+M1  - Query date: 2026-01-09 14:09:08
+M1  - 15 cites: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85092600424&origin=inward
+N1  - Cited By (since 2020): 15
+ER  - 
+
+TY  - Article
+AU  - Wang, H.
+TI  - Target-generating quantum error correction coding scheme based on generative confrontation network
+JF  - Quantum Information Processing
+DO  - 10.1007/s11128-022-03616-4
+SN  - 1570-0755
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85135847912&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/85135847912
+PY  - 2022///
+VL  - 21
+IS  - 8
+M1  - Query date: 2026-01-09 14:09:08
+M1  - 14 cites: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85135847912&origin=inward
+N1  - Cited By (since 2022): 14
+ER  - 
+
+TY  - Article
+AU  - Bordoni, S.
+TI  - Convolutional neural network based decoders for surface codes
+JF  - Quantum Information Processing
+DO  - 10.1007/s11128-023-03898-2
+SN  - 1570-0755
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85150891453&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/85150891453
+PY  - 2023///
+VL  - 22
+IS  - 3
+M1  - Query date: 2026-01-09 14:09:08
+M1  - 10 cites: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85150891453&origin=inward
+N1  - Cited By (since 2023): 10
+ER  - 
+
+TY  - Article
+AU  - Li, A.
+TI  - Convolutional-Neural-Network-Based Hexagonal Quantum Error Correction Decoder
+JF  - Applied Sciences Switzerland
+DO  - 10.3390/app13179689
+SN  - 2076-3417
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85170379472&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/85170379472
+PY  - 2023///
+VL  - 13
+IS  - 17
+M1  - Query date: 2026-01-09 14:09:08
+M1  - 8 cites: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85170379472&origin=inward
+N1  - Cited By (since 2023): 8
+ER  - 
+
+TY  - Article
+AU  - Lacroix, N.
+TI  - Scaling and logic in the colour code on a superconducting quantum processor
+JF  - Nature
+DO  - 10.1038/s41586-025-09061-4
+SN  - 0028-0836
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105009614296&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/105009614296
+PY  - 2025///
+VL  - 645
+IS  - 8081
+SP  - 614
+EP  - 619
+M1  - Query date: 2026-01-09 14:09:08
+M1  - 7 cites: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105009614296&origin=inward
+N1  - Cited By (since 2025): 7
+ER  - 
+
+TY  - Article
+AU  - Li, F.
+TI  - Recurrent neural network decoding of rotated surface codes based on distributed strategy
+JF  - Chinese Physics B
+DO  - 10.1088/1674-1056/ad2bef
+SN  - 1674-1056
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85188915446&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/85188915446
+PY  - 2024///
+VL  - 33
+IS  - 4
+M1  - Query date: 2026-01-09 14:09:08
+M1  - 5 cites: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85188915446&origin=inward
+N1  - Cited By (since 2024): 5
+ER  - 
+
+TY  - Article
+AU  - Sivak, V.
+TI  - Optimization of Decoder Priors for Accurate Quantum Error Correction
+JF  - Physical Review Letters
+DO  - 10.1103/PhysRevLett.133.150603
+SN  - 0031-9007
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85206692502&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/85206692502
+PY  - 2024///
+VL  - 133
+IS  - 15
+M1  - Query date: 2026-01-09 14:09:08
+M1  - 4 cites: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85206692502&origin=inward
+N1  - Cited By (since 2024): 4
+ER  - 
+
+TY  - Article
+AU  - Qu, Y.J.
+TI  - Approximate error correction scheme for three-dimensional surface codes based reinforcement learning
+JF  - Chinese Physics B
+DO  - 10.1088/1674-1056/acd8a9
+SN  - 1674-1056
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85176385587&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/85176385587
+PY  - 2023///
+VL  - 32
+IS  - 10
+M1  - Query date: 2026-01-09 14:09:08
+M1  - 3 cites: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85176385587&origin=inward
+N1  - Cited By (since 2023): 3
+ER  - 
+
+TY  - Article
+AU  - Wang, H.W.
+TI  - Determining quantum topological semion code decoder performance and error correction effectiveness with reinforcement learning
+JF  - Frontiers in Physics
+DO  - 10.3389/fphy.2022.981225
+SN  - 2296-424X
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85136902935&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/85136902935
+PY  - 2022///
+VL  - 10
+M1  - Query date: 2026-01-09 14:09:08
+M1  - 3 cites: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85136902935&origin=inward
+N1  - Cited By (since 2022): 3
+ER  - 
+
+TY  - Article
+AU  - Lange, M.
+TI  - Data-driven decoding of quantum error correcting codes using graph neural networks
+JF  - Physical Review Research
+DO  - 10.1103/PhysRevResearch.7.023181
+SN  - 2643-1564
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105006587385&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/105006587385
+PY  - 2025///
+VL  - 7
+IS  - 2
+M1  - Query date: 2026-01-09 14:09:08
+M1  - 3 cites: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105006587385&origin=inward
+N1  - Cited By (since 2025): 3
+ER  - 
+
+TY  - Article
+AU  - Jung, H.
+TI  - Convolutional Neural Decoder for Surface Codes
+JF  - IEEE Transactions on Quantum Engineering
+DO  - 10.1109/TQE.2024.3419773
+SN  - 2689-1808
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85197085055&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/85197085055
+PY  - 2024///
+VL  - 5
+M1  - Query date: 2026-01-09 14:09:08
+M1  - 1 cites: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85197085055&origin=inward
+N1  - Cited By (since 2024): 1
+ER  - 
+
+TY  - Conference Paper
+AU  - Ali, H.
+TI  - Reducing the Error Rate of a Superconducting Logical Qubit using Analog Readout Information
+JF  - Proceedings IEEE Quantum Week 2024 Qce 2024
+DO  - 10.1109/QCE60285.2024.10316
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85217159332&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/85217159332
+PY  - 2024///
+VL  - 2
+SP  - 382
+EP  - 383
+M1  - Query date: 2026-01-09 14:09:08
+ER  - 
+
+TY  - Article
+AU  - Yon, V.
+TI  - A memristive neural decoder for cryogenic fault-tolerant quantum error correction
+JF  - Quantum Science and Technology
+DO  - 10.1088/2058-9565/adc3ba
+SN  - 2058-9565
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105001505048&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/105001505048
+PY  - 2025///
+VL  - 10
+IS  - 2
+M1  - Query date: 2026-01-09 14:09:08
+ER  - 
+
+TY  - Article
+AU  - Xiao, B.
+TI  - A graph neural network and multi-task learning-based decoding algorithm for enhancing XZZX code stability in biased noise
+JF  - Chinese Physics B
+DO  - 10.1088/1674-1056/adbadb
+SN  - 1674-1056
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105004659228&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/105004659228
+PY  - 2025///
+VL  - 34
+IS  - 5
+M1  - Query date: 2026-01-09 14:09:08
+ER  - 
+
+TY  - Article
+AU  - Fan, Z.
+TI  - A Hybrid Architecture Decoder Integrating Kolmogorov-Arnold Network and Transformer for Decoding Rotating Surface Codes
+JF  - International Journal of Theoretical Physics
+DO  - 10.1007/s10773-025-06188-y
+SN  - 0020-7748
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105021107281&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/105021107281
+PY  - 2025///
+VL  - 64
+IS  - 11
+M1  - Query date: 2026-01-09 14:09:08
+ER  - 
+
+TY  - Article
+AU  - Fan, Z.
+TI  - Quantum error correction with Kolmogorov–Arnold network for rotated surface codes decoding
+JF  - Quantum Information Processing
+DO  - 10.1007/s11128-025-04826-2
+SN  - 1570-0755
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105010426250&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/105010426250
+PY  - 2025///
+VL  - 24
+IS  - 7
+M1  - Query date: 2026-01-09 14:09:08
+ER  - 
+
+TY  - Conference Paper
+AU  - Zhao, Z.
+TI  - DQN-Based Decoder for depolarizing noise on Rotated Surface Code
+JF  - 2025 7th International Conference on Next Generation Data Driven Networks Ngdn 2025
+DO  - 10.1109/NGDN66208.2025.11182103
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105019309936&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/105019309936
+PY  - 2025///
+SP  - 410
+EP  - 415
+M1  - Query date: 2026-01-09 14:09:08
+ER  - 
+
+TY  - Article
+AU  - Tian, C.
+TI  - Transformer-based quantum error decoding enhanced by QGANs: towards scalable surface code correction algorithms
+JF  - EPJ Quantum Technology
+DO  - 10.1140/epjqt/s40507-025-00383-w
+SN  - 2196-0763
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105009022679&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/105009022679
+PY  - 2025///
+VL  - 12
+IS  - 1
+M1  - Query date: 2026-01-09 14:09:08
+ER  - 
+
+TY  - Article
+AU  - Fan, J.
+TI  - Neural network-based decoding for bias-tailored quantum codes over quantum channels with asymmetric noise
+JF  - Communications in Theoretical Physics
+DO  - 10.1088/1572-9494/ade49c
+SN  - 0253-6102
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105012405027&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/105012405027
+PY  - 2025///
+VL  - 77
+IS  - 12
+M1  - Query date: 2026-01-09 14:09:08
+ER  - 
+
+TY  - Conference Paper
+AU  - Chong, Y.S.
+TI  - Lookup Table and Neural Network Based Decoders for Real Time Quantum Error Correction
+JF  - Proceedings International Soc Design Conference 2024 Isocc 2024
+DO  - 10.1109/ISOCC62682.2024.10762113
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85213342004&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/85213342004
+PY  - 2024///
+SP  - 91
+EP  - 92
+M1  - Query date: 2026-01-09 14:09:08
+ER  - 
+
+TY  - Conference Paper
+AU  - Weißl, O.
+TI  - An Equivariant Machine Learning Decoder for 3D Toric Codes
+JF  - Proceedings 2025 International Conference on Quantum Communications Networking and Computing Qcnc 2025
+DO  - 10.1109/QCNC64685.2025.00112
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105007875833&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/105007875833
+PY  - 2025///
+SP  - 672
+EP  - 676
+M1  - Query date: 2026-01-09 14:09:08
+ER  - 
+
+TY  - Conference Paper
+AU  - Wang, H.
+TI  - CIM-Based Parallel Fully FFNN Surface Code High-Level Decoder for Quantum Error Correction
+JF  - Proceedings Design Automation and Test in Europe Date
+DO  - 10.23919/DATE64628.2025.10993142
+SN  - 1530-1591
+UR  - https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105006932410&origin=inward
+UR  - https://api.elsevier.com/content/abstract/scopus_id/105006932410
+PY  - 2025///
+M1  - Query date: 2026-01-09 14:09:08
+ER  - 
+

@@ -1,0 +1,88 @@
+covidence_id,study,year,thesis,arch,code,noise,max_d,baseline,outcome,latency,hardware_data,drift,code_available
+#81,Varsamopoulos 2020,2020,False,Recurrent (RNN/LSTM),Surface,Circuit-level,9,standard,better,Software timing,N,N,N
+#82,Overwater 2022,2022,False,Feed-forward (FFNN/MLP),Surface,Code-capacity,9,standard,comparable,Hardware estimate (synthesis/simulator),N,N,N
+#83,Meinerz 2022,2022,False,Hybrid NN+classical,Surface/toric,Phenomenological,255,standard,better,Software timing,N,N,N
+#84,Wang 2022,2022,False,Convolutional (CNN),Toric,Code-capacity,9,literature-only,better,Not reported,N,N,N
+#85,Fitzek 2020,2020,False,Reinforcement learning,Toric,Code-capacity,9,standard,better,Not reported,N,N,Y
+#86,Varsamopoulos 2020,2020,False,Hybrid NN+classical,Surface,Code-capacity,9,standard,comparable,Not reported,N,N,N
+#87,Chamberland 2023,2023,False,Hybrid NN+classical,Surface,Circuit-level,13,standard,worse,Hardware estimate (synthesis/simulator),N,N,N
+#88,Davaasuren 2020,2020,False,Feed-forward (FFNN/MLP),Surface + colour,Code-capacity,11,standard,better,Software timing,N,N,N
+#90,Bordoni 2023,2023,False,Convolutional (CNN),Surface,Phenomenological,11,standard,mixed,Not reported,N,N,N
+#91,Li 2023,2023,False,Convolutional (CNN),Heavy-hex,Code-capacity,9,literature-only,better,Not reported,N,N,N
+#97,Lange 2025,2025,False,Graph neural network,Surface + colour,Circuit-level,9,strong,better,Not reported,Y,N,Y
+#98,Jung 2024,2024,False,Convolutional (CNN),Surface,Experimental hardware data,7,strong,better,Complexity only,Y,N,N
+#100,Yon 2025,2025,False,Recurrent (RNN/LSTM),Surface,Circuit-level,3,none,comparable,Hardware estimate (synthesis/simulator),N,N,N
+#101,Xiao 2025,2025,False,Graph neural network,Other,Code-capacity,11,standard,better,Not reported,N,N,N
+#105,Tian 2025,2025,False,Transformer / attention,Surface,Phenomenological,5,standard,better,Not reported,N,N,Y
+#107,Chong 2024,2024,False,Feed-forward (FFNN/MLP),Surface,Not reported,5,standard,comparable,Measured on hardware,N,N,N
+#108,Weißl 2025,2025,False,Transformer / attention,Higher-dimensional toric/surface,Code-capacity,9,strong,worse,Not reported,N,N,Y
+#109,Wang 2025,2025,False,Feed-forward (FFNN/MLP),Surface,Code-capacity,9,unclear,no head-to-head,Hardware estimate (synthesis/simulator),N,N,N
+#110,Andreasson 2019,2019,True,Reinforcement learning,Toric,Code-capacity,7,standard,comparable,Not reported,N,N,Y
+#115,Wang 2022,2022,False,Reinforcement learning,Other topological,Code-capacity,9,literature-only,no head-to-head,Not reported,N,N,N
+#117,Qu 2023,2023,False,Reinforcement learning,Higher-dimensional toric/surface,Phenomenological,11,standard,better,Not reported,N,N,N
+#118,Veeresh 2024,2024,False,Reinforcement learning,Surface,Code-capacity,,none,no head-to-head,Not reported,N,N,N
+#119,Colomer 2020,2020,False,Reinforcement learning,Toric,Code-capacity,9,standard,comparable,Not reported,N,N,N
+#120,Shibah 2025,2025,False,Reinforcement learning,Surface,Phenomenological,11,standard,better,Software timing,N,partial,Y
+#125,Sheth 2020,2020,False,Hybrid NN+classical,Surface,Code-capacity,11,standard,better,Not reported,N,N,N
+#133,Cao 2022,2022,False,Convolutional (CNN),Other topological,Code-capacity,11,literature-only,no head-to-head,Not reported,N,N,N
+#135,Baireuther 2018,2018,False,Recurrent (RNN/LSTM),Surface,Circuit-level,3,standard,better,Not reported,N,N,Y
+#137,Bhoumik 2022,2022,False,Hybrid NN+classical,Surface,Phenomenological,7,standard,better,Software timing,N,N,N
+#139,Cao 2025,2025,False,Generative,Surface,Circuit-level,13,strong,better,Software timing,N,N,Y
+#145,Havstöm 2023,2023,True,Graph neural network,Surface,Code-capacity,15,standard,mixed,Software timing,N,N,N
+#146,Sweke 2020,2020,False,Reinforcement learning,Surface,Phenomenological,5,none,better,Not reported,N,N,Y
+#148,Wang 2023,2023,False,Transformer / attention,Surface,Phenomenological,9,standard,better,Not reported,N,N,N
+#151,Varbanov 2025,2025,False,Recurrent (RNN/LSTM),Surface,Experimental hardware data,7,strong,mixed,Not reported,Y,N,Y
+#153,Becker 2021,2021,True,Reinforcement learning,Surface,Phenomenological,7,literature-only,comparable,Not reported,N,N,Y
+#157,Ding 2022,2022,False,Convolutional (CNN),Surface + colour,Code-capacity,9,literature-only,no head-to-head,Not reported,N,N,N
+#158,Qi-Di 2024,2024,False,Feed-forward (FFNN/MLP),Surface,Code-capacity,9,standard,better,Not reported,N,N,N
+#159,Bergentall 2021,2021,True,Graph neural network,Surface,Code-capacity,9,standard,worse,Not reported,N,N,N
+#161,Menti 2024,2024,True,Other,Toric,Code-capacity,10,standard,mixed,Complexity only,N,N,Y
+#163,Hu 2025,2025,False,Transformer / attention,Surface + colour,Experimental hardware data,11,strong,better,Software timing,Y,N,Y
+#166,Senior 2025,2025,False,Transformer / attention,Surface + colour,Experimental hardware data,23,strong,better,Measured on hardware,Y,partial,Y
+#167,Bhoumik 2024,2024,False,Feed-forward (FFNN/MLP),Heavy-hex,Code-capacity,7,standard,better,Not reported,N,N,N
+#169,Torlai 2017,2017,False,Generative,Toric,Code-capacity,6,standard,comparable,Not reported,N,N,N
+#170,Chen 2024,2024,False,Reinforcement learning,Other topological,Code-capacity,11,literature-only,comparable,Not reported,N,N,N
+#171,Ueno 2022,2022,False,Hybrid NN+classical,Surface,Phenomenological,13,standard,mixed,Hardware estimate (synthesis/simulator),N,N,N
+#174,Gicev 2023,2023,False,Hybrid NN+classical,Surface,Code-capacity,1000,standard,better,Complexity only,N,N,N
+#182,Matekole 2022,2022,False,Reinforcement learning,Surface,Phenomenological,5,none,better,Not reported,N,partial,N
+#188,Varsamopoulos 2017,2017,False,Hybrid NN+classical,Surface,Circuit-level,7,standard,comparable,Complexity only,N,N,N
+#195,Choukroun 2024,2024,False,Transformer / attention,Surface/toric,Phenomenological,10,standard,better,Software timing,N,N,Y
+#202,Zhu 2022,2022,True,Reinforcement learning,Surface,Code-capacity,55,standard,mixed,Software timing,N,N,N
+#205,Breuckmann 2018,2018,False,Convolutional (CNN),Higher-dimensional toric/surface,Phenomenological,12,literature-only,comparable,Not reported,N,N,N
+#210,Bausch 2024,2024,False,Transformer / attention,Surface,Experimental hardware data,11,strong,better,Software timing,Y,N,N
+#215,Egorov 2023,2023,False,Convolutional (CNN),Toric,Code-capacity,21,standard,better,Not reported,N,N,N
+#216,Zhang 2025,2025,False,Transformer / attention,Surface,Circuit-level,7,strong,better,Software timing,N,N,N
+#223,Ikeda 2025,2025,False,Transformer / attention,Surface,Experimental hardware data,5,none,no head-to-head,Not reported,Y,N,N
+#225,,0,True,Graph neural network,Surface,Circuit-level,7,standard,better,Not reported,N,N,N
+#229,Ji 2025,2025,False,Transformer / attention,Toric,Code-capacity,10,standard,better,Not reported,N,N,N
+#232,Ji 2023,2023,False,Hybrid NN+classical,Surface,Code-capacity,13,strong,better,Not reported,N,N,N
+#233,Cao 2023,2023,False,Transformer / attention,Surface,Code-capacity,7,standard,better,Complexity only,N,N,Y
+#235,Hall 2024,2024,False,Hybrid NN+classical,Heavy-hex,Experimental hardware data,11,standard,worse,Not reported,Y,N,N
+#237,Martin 2022,2022,True,Feed-forward (FFNN/MLP),Surface,Code-capacity,3,none,no head-to-head,Software timing,N,N,N
+#240,Baireuther 2019,2019,False,Recurrent (RNN/LSTM),Colour,Circuit-level,7,none,better,Not reported,N,N,Y
+#248,Zhang 2023,2023,False,Convolutional (CNN),Surface,Circuit-level,7,standard,comparable,Measured on hardware,N,N,N
+#257,Gicev 2025,2025,False,Hybrid NN+classical,Surface,Circuit-level,97,standard,comparable,Software timing,N,N,N
+#266,Fjelddahl 2024,2024,True,Hybrid NN+classical,Surface,Circuit-level,5,standard,worse,Not reported,N,N,N
+#267,Li 2024,2024,False,Recurrent (RNN/LSTM),Surface,Circuit-level,9,standard,better,Not reported,N,N,N
+#271,Badger 2021,2021,True,Feed-forward (FFNN/MLP),Surface,Phenomenological,7,standard,mixed,Software timing,N,N,N
+#278,Li 2025,2025,False,Generative,Toric,Code-capacity,5,standard,better,Not reported,N,N,N
+#284,Chamberland 2018,2018,False,Recurrent (RNN/LSTM),Surface,Circuit-level,5,standard,better,Complexity only,N,N,Y
+#286,Olsson 2020,2020,True,Reinforcement learning,Toric,Code-capacity,9,literature-only,comparable,Not reported,N,N,Y
+#289,Li 2025,2025,False,Transformer / attention,Surface,Phenomenological,9,standard,better,Not reported,N,N,N
+#293,Maskara 2019,2019,False,Feed-forward (FFNN/MLP),Colour,Code-capacity,11,standard,better,Not reported,N,N,N
+#296,Ge 2025,2025,False,Graph neural network,Surface,Code-capacity,7,standard,better,Not reported,N,N,N
+#312,Ataides 2025,2025,False,Transformer / attention,Surface + colour,Circuit-level,7,strong,comparable,Software timing,N,N,N
+#313,Ni 2020,2020,False,Convolutional (CNN),Toric,Code-capacity,64,standard,comparable,Not reported,N,N,Y
+#315,Wagner 2019,2019,False,Feed-forward (FFNN/MLP),Toric,Code-capacity,7,standard,better,Not reported,N,N,N
+#319,Cicero 2025,2025,False,Graph neural network,Surface,Circuit-level,7,standard,no head-to-head,Measured on hardware,N,N,N
+#336,Pridgar 2025,2025,True,Graph neural network,Surface,Circuit-level,9,unclear,no head-to-head,Not reported,N,N,N
+#342,Chinni 2019,2019,False,Feed-forward (FFNN/MLP),Colour,Code-capacity,12,literature-only,better,Not reported,N,N,N
+#344,Peled 2026,2026,False,Hybrid NN+classical,Surface/toric,Code-capacity,10,strong,better,Not reported,N,N,N
+#346,Krastanov 2017,2017,False,Feed-forward (FFNN/MLP),Toric,Code-capacity,9,standard,better,Not reported,N,N,N
+#389,Wang 2024,2024,True,Convolutional (CNN),Toric,Code-capacity,9,standard,worse,Software timing,N,N,N
+#397,Huo 2025,2025,False,Convolutional (CNN),Surface,Circuit-level,5,standard,comparable,Measured on hardware,N,N,Y
+#398,Zhou 2025,2025,False,Transformer / attention,Surface,Circuit-level,5,strong,comparable,Software timing,N,N,Y
+#419,Lee 2025,2025,False,Transformer / attention,Surface,Experimental hardware data,5,strong,comparable,Software timing,Y,N,N
+#426,Varona 2020,2020,False,Convolutional (CNN),Other topological,Code-capacity,7,standard,better,Not reported,N,N,Y
+#471,Fernandez 2018,2018,True,Convolutional (CNN),Toric,Code-capacity,8,none,no head-to-head,Not reported,N,N,N
+#485,Théveniaut 2021,2021,False,Reinforcement learning,Toric,Code-capacity,7,standard,comparable,Not reported,N,N,Y
